@@ -1,0 +1,320 @@
+container:
+  type: ColumnPanel
+  properties: {col_widths: '{}'}
+components:
+- type: Spacer
+  properties: {height: 32}
+  name: spacer_1
+  layout_properties: {grid_position: 'DDOKIR,BOUXTS'}
+- type: Label
+  properties: {role: headline, align: center, tooltip: '', border: '', foreground: 'theme:Black',
+    visible: true, text: Edit House / Unit Details, font_size: 20, font: '', spacing_above: small,
+    icon_align: left, spacing_below: small, italic: false, background: 'theme:Secondary
+      700', bold: false, underline: false, icon: ''}
+  name: label_2
+  layout_properties:
+    col_widths: {}
+    grid_position: UMGIRX,UXDLLG
+- type: Spacer
+  properties: {height: 32}
+  name: spacer_4
+  layout_properties: {grid_position: 'ZCACKL,JZEOFZ'}
+- type: ColumnPanel
+  properties: {role: null, tooltip: '', border: '', foreground: '', visible: true,
+    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
+    spacing_below: small, background: ''}
+  name: card_2
+  layout_properties: {grid_position: 'KSZGEG,NFZXGM'}
+  components:
+  - type: Button
+    properties: {role: secondary-color, align: full, tooltip: '', border: '', enabled: true,
+      foreground: 'theme:Secondary 700', visible: true, text: Update, font_size: 16,
+      font: '', spacing_above: small, icon_align: left, spacing_below: small, italic: false,
+      background: 'theme:Black', bold: false, underline: false, icon: ''}
+    name: btn_Update
+    layout_properties: {grid_position: 'TBZUXM,UKZLXF'}
+    event_bindings: {click: btn_Update_click}
+  - type: Button
+    properties: {role: secondary-color, align: full, tooltip: '', border: '', enabled: true,
+      foreground: 'theme:Secondary 700', visible: true, text: Add New House, font_size: 16,
+      font: '', spacing_above: small, icon_align: left, spacing_below: small, italic: false,
+      background: 'theme:Black', bold: false, underline: false, icon: ''}
+    name: btn_AddNewHouse
+    layout_properties:
+      col_widths: {}
+      grid_position: TBZUXM,UUFXQQ
+    event_bindings: {click: btn_AddNewHouse_click}
+- type: Spacer
+  properties: {height: 32}
+  name: spacer_5
+  layout_properties: {grid_position: 'FPVNDK,NMBZVA'}
+- type: ColumnPanel
+  properties: {role: card, tooltip: '', border: '', foreground: '', visible: true,
+    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
+    spacing_below: small, background: 'theme:Secondary 700'}
+  name: card_4
+  layout_properties: {grid_position: 'QYKHFG,LCFCOV'}
+  components:
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+      visible: true, text: Select House, font_size: 20, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+      bold: false, underline: false, icon: ''}
+    name: lbl_Select
+    layout_properties: {grid_position: 'XJEIJV,AEXSBR'}
+  - type: DropDown
+    properties:
+      role: null
+      align: full
+      tooltip: ''
+      placeholder: Select house to edit
+      border: ''
+      enabled: true
+      foreground: ''
+      items: []
+      visible: true
+      font_size: null
+      font: ''
+      spacing_above: small
+      spacing_below: small
+      italic: false
+      background: ''
+      bold: false
+      underline: false
+      include_placeholder: true
+    name: drop_down_houses
+    layout_properties: {grid_position: 'XJEIJV,WDQQSK'}
+    event_bindings: {change: drop_down_houses_change}
+- type: ColumnPanel
+  properties: {col_widths: '{}'}
+  name: column_panel_2
+  layout_properties:
+    col_widths: {}
+    grid_position: VIPREQ,RGONZS
+  components: []
+- type: ColumnPanel
+  properties: {role: card, tooltip: '', border: solid, foreground: '', visible: true,
+    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
+    spacing_below: small, background: ''}
+  name: card_1
+  layout_properties: {grid_position: 'WRORYD,LQSUJB'}
+  components:
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:Primary
+        700', visible: true, text: Unit Details, font_size: 20, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1
+    layout_properties: {grid_position: 'JJJEEZ,TGALQF'}
+  - type: ColumnPanel
+    properties: {col_widths: '{}'}
+    name: column_panel_1
+    layout_properties: {grid_position: 'OJJIUL,JSVWGZ'}
+    components:
+    - type: Label
+      properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+        visible: true, text: House No *, font_size: 16, font: '', spacing_above: small,
+        icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+        bold: false, underline: false, icon: ''}
+      name: lbl_House
+      layout_properties: {grid_position: 'ZXXHTB,ZNIWPW'}
+    - type: TextBox
+      properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+        border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
+        font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+        background: '', bold: false, underline: false}
+      name: txt_HouseNo
+      layout_properties: {grid_position: 'ZXXHTB,QVJZMP'}
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+      visible: true, text: Token Meter No *, font_size: 16, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+      bold: false, underline: false, icon: ''}
+    name: lbl_TokenNo
+    layout_properties: {grid_position: 'KVHMHY,ZUDLOO'}
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
+      font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_TokenNo
+    layout_properties: {grid_position: 'KVHMHY,JRGOLF'}
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+      visible: true, text: Water Meter No *, font_size: 16, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+      bold: false, underline: false, icon: ''}
+    name: lbl_WaterMeterNo
+    layout_properties: {grid_position: 'LDWKSO,YOHTXT'}
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
+      font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_WaterMeterNo
+    layout_properties: {grid_position: 'LDWKSO,UGNXZQ'}
+- type: Spacer
+  properties: {height: 32}
+  name: spacer_3
+  layout_properties: {grid_position: 'QHIBTO,UKQPSW'}
+- type: ColumnPanel
+  properties: {role: card, tooltip: '', border: solid, foreground: '', visible: true,
+    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
+    spacing_below: small, background: ''}
+  name: card_1_copy
+  layout_properties:
+    col_widths: {}
+    grid_position: SPZNLU,RGNTDA
+  components:
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:Primary
+        700', visible: true, text: Unit Rates, font_size: 20, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: lbl_Section2
+    layout_properties: {grid_position: 'JJJEEZ,TGALQF'}
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+      visible: true, text: Rent Amount *, font_size: 16, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+      bold: false, underline: false, icon: ''}
+    name: lbl_RentAmount
+    layout_properties:
+      col_widths: {}
+      grid_position: RNHHFZ,QHPWYS
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
+      font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_RentAmount
+    layout_properties:
+      col_widths: {}
+      grid_position: RNHHFZ,WYMIPC
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+      visible: true, text: Rent Deposit *, font_size: 16, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+      bold: false, underline: false, icon: ''}
+    name: lbl_Rentdeposit
+    layout_properties:
+      col_widths: {}
+      grid_position: RQVVQC,XTWRQE
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
+      font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_RentDeposit
+    layout_properties:
+      col_widths: {}
+      grid_position: RQVVQC,IHHIZK
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+      visible: true, text: Water Per M3 *, font_size: 16, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+      bold: false, underline: false, icon: ''}
+    name: lbl_WaterUnitCost
+    layout_properties:
+      col_widths: {}
+      grid_position: ZBBLKS,VKRPOL
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
+      font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_WaterPerM3
+    layout_properties:
+      col_widths: {}
+      grid_position: ZBBLKS,ONQCKH
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+      visible: true, text: Water Deposit *, font_size: 16, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+      bold: false, underline: false, icon: ''}
+    name: lbl_WaterDeposit
+    layout_properties:
+      col_widths: {}
+      grid_position: IBVIVA,HLHZNN
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
+      font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_WaterDeposit
+    layout_properties:
+      col_widths: {}
+      grid_position: IBVIVA,BBANAJ
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+      visible: true, text: Garbage *, font_size: 16, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+      bold: false, underline: false, icon: ''}
+    name: lbl_Garbage
+    layout_properties:
+      col_widths: {}
+      grid_position: HWCKZQ,VZDYDT
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
+      font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_Garbage
+    layout_properties:
+      col_widths: {}
+      grid_position: HWCKZQ,LPQONQ
+- type: Spacer
+  properties: {height: 32}
+  name: spacer_2
+  layout_properties: {grid_position: 'RFECPA,SQNTGI'}
+- type: ColumnPanel
+  properties: {role: card, tooltip: '', border: solid, foreground: '', visible: true,
+    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
+    spacing_below: small, background: ''}
+  name: card_3
+  layout_properties: {grid_position: 'AHCZTT,AYKURI'}
+  components:
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:Primary
+        700', visible: true, text: Occupation Status, font_size: 20, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: lbl_Section3
+    layout_properties:
+      col_widths: {}
+      grid_position: QYXKIR,ELNEMS
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+      visible: true, text: 'Vacant ', font_size: 16, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+      bold: false, underline: false, icon: ''}
+    name: lbl_Occupation
+    layout_properties: {grid_position: 'DYFQCK,QTEPQK'}
+  - type: DropDown
+    properties:
+      role: null
+      align: full
+      tooltip: ''
+      placeholder: Select occupation status
+      border: ''
+      enabled: true
+      foreground: ''
+      items: ['No', 'Yes']
+      visible: true
+      font_size: 16
+      font: ''
+      spacing_above: small
+      spacing_below: small
+      italic: false
+      background: ''
+      bold: false
+      underline: false
+      include_placeholder: true
+    name: drop_down_OccupationStatus
+    layout_properties: {grid_position: 'DYFQCK,CNOZQO'}
+    event_bindings: {}
+- type: Spacer
+  properties: {height: 32}
+  name: spacer_6
+  layout_properties: {grid_position: 'DPDMMM,VYQJMZ'}
+is_package: true

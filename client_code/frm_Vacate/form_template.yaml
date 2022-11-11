@@ -1,0 +1,42 @@
+container:
+  type: ColumnPanel
+  properties: {col_widths: '{}'}
+components:
+- type: Label
+  properties: {role: headline, align: center, tooltip: '', border: '', foreground: 'theme:Black',
+    visible: true, text: 'Vacate Tenant
+
+      ', font_size: 20, font: '', spacing_above: small, icon_align: left, spacing_below: small,
+    italic: false, background: 'theme:Secondary 700', bold: false, underline: false,
+    icon: ''}
+  name: label_2
+  layout_properties:
+    col_widths: {}
+    grid_position: FTLQBE,EPYZKA
+- type: DataGrid
+  properties:
+    role: null
+    columns:
+    - {id: VQYGXN, title: House / Unit, data_key: House, expand: true, width: '100'}
+    - {id: IJFFVU, title: Tenant, data_key: TenantName, width: '100', expand: true}
+    - {id: EAFXEW, title: ID / PP No, data_key: IDPPNo, width: '100', expand: true}
+    - {id: IMKCNL, title: '', data_key: '', expand: true, width: '100'}
+    auto_header: true
+    tooltip: ''
+    border: solid
+    foreground: ''
+    rows_per_page: 20
+    visible: true
+    wrap_on: never
+    show_page_controls: true
+    spacing_above: small
+    spacing_below: small
+    background: ''
+  name: data_grid_1
+  layout_properties: {grid_position: 'AEDUEN,IJOMZB'}
+  components:
+  - type: RepeatingPanel
+    properties: {spacing_above: none, spacing_below: none, item_template: frm_Vacate.RowTemplate5}
+    name: repeating_panel_1
+    layout_properties: {}
+is_package: true

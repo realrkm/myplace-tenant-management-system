@@ -1,0 +1,64 @@
+container:
+  type: ColumnPanel
+  properties: {col_widths: '{}'}
+components:
+- type: Label
+  properties: {role: null, align: right, tooltip: '', border: '', foreground: '',
+    visible: true, text: '', font_size: null, font: '', spacing_above: small, icon_align: left,
+    spacing_below: small, italic: false, background: '', bold: false, underline: false,
+    icon: ''}
+  name: label_2
+  layout_properties:
+    col_widths: {}
+    grid_position: WMEICF,VIONIP
+- type: ColumnPanel
+  properties: {role: null, tooltip: '', border: '', foreground: '', visible: true,
+    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
+    spacing_below: small, background: ''}
+  name: card_1
+  layout_properties: {grid_position: 'DKINHB,HSMAWD'}
+  components:
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:Black',
+      visible: true, text: Tenant Report, font_size: 14, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: 'theme:Secondary
+        700', bold: false, underline: false, icon: ''}
+    name: label_1
+    layout_properties:
+      col_widths: {}
+      grid_position: WYLADX,XKRCDU
+  - type: DataGrid
+    properties:
+      role: null
+      columns:
+      - {id: PUDIBB, title: House, data_key: House, expand: true}
+      - {id: JTMKLF, title: Tenant, data_key: TenantName, expand: true}
+      - {id: LMYTZE, title: IDPPNo, data_key: IDPPNo, expand: true}
+      - {id: AKMJKS, title: Mobile, data_key: Mobile, expand: true}
+      auto_header: true
+      tooltip: ''
+      border: solid
+      foreground: ''
+      rows_per_page: 0
+      visible: true
+      wrap_on: never
+      show_page_controls: false
+      spacing_above: small
+      spacing_below: small
+      background: ''
+    name: data_grid_1
+    layout_properties: {grid_position: 'PYLFUN,VJBQQW'}
+    components:
+    - type: RepeatingPanel
+      properties: {role: null, tooltip: '', border: solid, foreground: 'theme:Black',
+        items: null, visible: true, spacing_above: none, spacing_below: none, item_template: frm_TenantReport.RowTemplate2,
+        background: ''}
+      name: repeating_panel_1
+      layout_properties: {}
+  - type: Spacer
+    properties: {height: 32}
+    name: spacer_2
+    layout_properties:
+      col_widths: {}
+      grid_position: BJJYAY,BHXIPW
+is_package: true

@@ -1,0 +1,421 @@
+dependencies: []
+services:
+- source: /runtime/services/tables.yml
+  client_config: {}
+  server_config: {}
+- source: /runtime/services/anvil/users.yml
+  client_config: {allow_signup: true, enable_automatically: true, use_email: true,
+    confirm_email: false, require_secure_passwords: true}
+  server_config: {user_table: users}
+- source: /runtime/services/anvil/secrets.yml
+  client_config: {}
+  server_config: {}
+startup: {type: form, module: Main}
+package_name: Tenant_Management_System
+allow_embedding: false
+name: Clone of Tenant Management System
+runtime_options: {version: 2, client_version: '3', server_version: python3-sandbox,
+  server_spec: null}
+metadata: {title: Tenant Management System -TMS, logo_img: 'asset:Screenshot_2022-03-17-08-19-29-74~2.jpg'}
+startup_form: null
+native_deps: {head_html: "<script>\n  function replaceBanner(){\n    var els = [].slice.apply(document.getElementsByClassName(\"\
+    anvil-show-banner\"));\n    for (var i = 0; i < els.length; i++) {\n      els[i].className\
+    \ = els[i].className.replace(/ *\\banvil-show-banner\\b/g, \" \");\n    }\n  }\n\
+    </script>"}
+db_schema:
+  tbl_stats:
+    title: tbl_stats
+    client: none
+    server: full
+    columns:
+    - name: Location
+      admin_ui: {width: 311}
+      type: string
+    - name: AccessedVia
+      admin_ui: {width: 200}
+      type: string
+    - name: LoggedDate
+      admin_ui: {width: 200}
+      type: string
+    - name: User
+      admin_ui: {width: 200}
+      type: string
+  tbl_paymentreport:
+    title: tbl_PaymentReport
+    client: none
+    server: full
+    columns:
+    - name: PaymentDate
+      admin_ui: {width: 200}
+      type: date
+    - name: Tenant
+      admin_ui: {width: 200}
+      type: string
+    - name: Item
+      admin_ui: {width: 200}
+      type: string
+    - name: AmountDue
+      admin_ui: {width: 200}
+      type: number
+    - name: AmountPaid
+      admin_ui: {width: 200}
+      type: number
+    - name: Balance
+      admin_ui: {width: 200}
+      type: number
+    - name: User
+      admin_ui: {width: 200}
+      type: link_single
+      target: users
+  tbl_individualreport:
+    title: tbl_individualreport
+    client: none
+    server: full
+    columns:
+    - name: Tenant
+      admin_ui: {width: 200}
+      type: string
+    - name: User
+      admin_ui: {width: 200}
+      type: link_single
+      target: users
+  tbl_waterbill:
+    title: tbl_WaterBill
+    client: none
+    server: full
+    columns:
+    - name: DateBilled
+      admin_ui: {width: 200}
+      type: date
+    - name: Tenant
+      admin_ui: {width: 200}
+      type: link_single
+      target: tbl_tenants
+    - name: PreviousReading
+      admin_ui: {width: 200}
+      type: number
+    - name: CurrentReading
+      admin_ui: {width: 200}
+      type: number
+    - name: TotalConsumption
+      admin_ui: {width: 200}
+      type: number
+    - name: User
+      admin_ui: {width: 200}
+      type: link_single
+      target: users
+    - name: DateCreated
+      admin_ui: {width: 200}
+      type: string
+  users:
+    title: Users
+    client: none
+    server: full
+    columns:
+    - name: email
+      admin_ui: {width: 200}
+      type: string
+    - name: enabled
+      admin_ui: {width: 200}
+      type: bool
+    - name: last_login
+      admin_ui: {width: 277}
+      type: datetime
+    - name: password_hash
+      admin_ui: {width: 327}
+      type: string
+    - name: n_password_failures
+      admin_ui: {width: 200}
+      type: number
+    - name: confirmed_email
+      admin_ui: {width: 200}
+      type: bool
+    - name: signed_up
+      admin_ui: {width: 268}
+      type: datetime
+  tbl_waterbillreceipt:
+    title: tbl_WaterBillReceipt
+    client: none
+    server: full
+    columns:
+    - name: House
+      admin_ui: {width: 200}
+      type: string
+    - name: Period
+      admin_ui: {width: 200}
+      type: string
+    - name: CurrentReading
+      admin_ui: {width: 200}
+      type: number
+    - name: PreviousReading
+      admin_ui: {width: 200}
+      type: number
+    - name: Consumption
+      admin_ui: {width: 200}
+      type: number
+    - name: Total
+      admin_ui: {width: 200}
+      type: number
+    - name: User
+      admin_ui: {width: 200}
+      type: link_single
+      target: users
+  tbl_tenants:
+    title: tbl_Tenants
+    client: none
+    server: full
+    columns:
+    - name: TenantName
+      admin_ui: {width: 200}
+      type: string
+    - name: IDPPNo
+      admin_ui: {width: 200}
+      type: string
+    - name: Mobile
+      admin_ui: {width: 200}
+      type: string
+    - name: Email
+      admin_ui: {width: 200}
+      type: string
+    - name: FamilySize
+      admin_ui: {width: 200}
+      type: number
+    - name: KinName
+      admin_ui: {width: 200}
+      type: string
+    - name: KinPhone
+      admin_ui: {width: 200}
+      type: string
+    - name: Relationship
+      admin_ui: {width: 200}
+      type: string
+    - name: WorkPlace
+      admin_ui: {width: 200}
+      type: string
+    - name: Position
+      admin_ui: {width: 200}
+      type: string
+    - name: Address
+      admin_ui: {width: 200}
+      type: string
+    - name: Code
+      admin_ui: {width: 200}
+      type: string
+    - name: Town
+      admin_ui: {width: 200}
+      type: string
+    - name: Tel
+      admin_ui: {width: 200}
+      type: string
+    - name: DateAssigned
+      admin_ui: {width: 200}
+      type: date
+    - name: House
+      admin_ui: {width: 200}
+      type: link_single
+      target: tbl_housedetails
+    - name: User
+      admin_ui: {width: 200}
+      type: link_single
+      target: users
+    - name: DateCreated
+      admin_ui: {width: 200}
+      type: string
+    - name: Archived
+      admin_ui: {width: 200}
+      type: bool
+  tbl_payments:
+    title: tbl_Payments
+    client: none
+    server: full
+    columns:
+    - name: ReceiptNo
+      admin_ui: {width: 200}
+      type: number
+    - name: PaymentDate
+      admin_ui: {width: 200}
+      type: date
+    - name: Tenant
+      admin_ui: {width: 200}
+      type: link_single
+      target: tbl_tenants
+    - name: RentDeposit
+      admin_ui: {width: 200}
+      type: number
+    - name: RentDepositPaid
+      admin_ui: {width: 200}
+      type: number
+    - name: RentDepositBal
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterDeposit
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterDepositPaid
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterDepositBal
+      admin_ui: {width: 200}
+      type: number
+    - name: RentDue
+      admin_ui: {width: 200}
+      type: number
+    - name: RentPaid
+      admin_ui: {width: 200}
+      type: number
+    - name: RentBal
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterDue
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterPaid
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterBal
+      admin_ui: {width: 200}
+      type: number
+    - name: GarbageDue
+      admin_ui: {width: 200}
+      type: number
+    - name: GarbagePaid
+      admin_ui: {width: 200}
+      type: number
+    - name: GarbageBal
+      admin_ui: {width: 200}
+      type: number
+    - name: TenancyAgreement
+      admin_ui: {width: 200}
+      type: number
+    - name: Repairs
+      admin_ui: {width: 200}
+      type: number
+    - name: Penalty
+      admin_ui: {width: 200}
+      type: number
+    - name: User
+      admin_ui: {width: 200}
+      type: link_single
+      target: users
+    - name: DateCreated
+      admin_ui: {width: 200}
+      type: string
+  tbl_housedetails:
+    title: tbl_HouseDetails
+    client: none
+    server: full
+    columns:
+    - name: HouseNo
+      admin_ui: {width: 200}
+      type: string
+    - name: TokenNo
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterMeterNo
+      admin_ui: {width: 200}
+      type: number
+    - name: RentAmount
+      admin_ui: {width: 200}
+      type: number
+    - name: RentDeposit
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterPerM3
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterDeposit
+      admin_ui: {width: 200}
+      type: number
+    - name: Garbage
+      admin_ui: {width: 200}
+      type: number
+    - name: User
+      admin_ui: {width: 200}
+      type: link_single
+      target: users
+    - name: DateCreated
+      admin_ui: {width: 200}
+      type: string
+    - name: Vacant
+      admin_ui: {width: 200}
+      type: string
+  tbl_paymentreceipts:
+    title: tbl_PaymentReceipts
+    client: none
+    server: full
+    columns:
+    - name: ReceiptNo
+      admin_ui: {width: 200}
+      type: number
+    - name: BalanceBF
+      admin_ui: {width: 200}
+      type: number
+    - name: PaymentDate
+      admin_ui: {width: 200}
+      type: date
+    - name: Tenant
+      admin_ui: {width: 200}
+      type: string
+    - name: RentDeposit
+      admin_ui: {width: 200}
+      type: number
+    - name: RentDepositPaid
+      admin_ui: {width: 200}
+      type: number
+    - name: RentDepositBal
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterDeposit
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterDepositPaid
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterDepositBal
+      admin_ui: {width: 200}
+      type: number
+    - name: RentDue
+      admin_ui: {width: 200}
+      type: number
+    - name: RentPaid
+      admin_ui: {width: 200}
+      type: number
+    - name: RentBal
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterDue
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterPaid
+      admin_ui: {width: 200}
+      type: number
+    - name: WaterBal
+      admin_ui: {width: 200}
+      type: number
+    - name: GarbageDue
+      admin_ui: {width: 200}
+      type: number
+    - name: GarbagePaid
+      admin_ui: {width: 200}
+      type: number
+    - name: GarbageBal
+      admin_ui: {width: 200}
+      type: number
+    - name: TenancyAgreement
+      admin_ui: {width: 200}
+      type: number
+    - name: Repairs
+      admin_ui: {width: 200}
+      type: number
+    - name: Penalty
+      admin_ui: {width: 200}
+      type: number
+    - name: User
+      admin_ui: {width: 200}
+      type: link_single
+      target: users
+secrets:
+  encryption_key:
+    value: {? '' : li9e2sW+sT/WEbGSItqO04MhiIHzlhhS5gSLcBN76u6w9rL6wlCLrfyCKvmNJZnMmpF13nSPxTdPAZ5XjJbysCMDmODvrRMAu5DhAi8KUQnoeFsIJ0LcR7jCIt7xSs6LJYenB9EDpBMdd24pKxZaRKXNoD+azdM=}
+    type: key
+renamed: true

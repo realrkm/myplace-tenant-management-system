@@ -1,0 +1,11 @@
+container: {type: DataRowPanel}
+components:
+- type: Button
+  properties: {role: null, align: center, tooltip: '', border: '', enabled: true,
+    foreground: 'theme:Secondary 700', visible: true, text: Vacate, font_size: null,
+    font: '', spacing_above: small, icon_align: left, spacing_below: small, italic: false,
+    background: 'theme:Black', bold: false, underline: false, icon: ''}
+  name: button_1
+  layout_properties: {column: IMKCNL}
+  event_bindings: {click: button_1_click}
+is_package: true

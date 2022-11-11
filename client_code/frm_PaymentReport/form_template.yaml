@@ -1,0 +1,140 @@
+container:
+  type: ColumnPanel
+  properties: {col_widths: '{}'}
+components:
+- type: Button
+  properties: {role: null, align: full, tooltip: '', border: '', enabled: true, foreground: '',
+    visible: true, text: Export To PDF, font_size: 16, font: '', spacing_above: small,
+    icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+    bold: false, underline: false, icon: ''}
+  name: button_1
+  layout_properties:
+    col_widths: {}
+    grid_position: GQTXDP,RTCNXP
+  event_bindings: {click: button_1_click}
+- type: ColumnPanel
+  properties: {role: card, tooltip: '', border: '', foreground: '', visible: true,
+    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
+    spacing_below: small, background: 'theme:Secondary 700'}
+  name: card_1
+  layout_properties:
+    col_widths: {}
+    grid_position: NOFTKW,NUOKBE
+  components:
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
+      visible: true, text: 'Select Current Tenant ', font_size: 20, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
+      bold: false, underline: false, icon: ''}
+    name: label_2
+    layout_properties: {grid_position: 'LGJIGW,BGPWQM'}
+  - type: DropDown
+    properties:
+      role: null
+      align: full
+      tooltip: ''
+      placeholder: Select Tenant
+      border: ''
+      enabled: true
+      foreground: ''
+      items: []
+      visible: true
+      font_size: null
+      font: ''
+      spacing_above: small
+      spacing_below: small
+      italic: false
+      background: ''
+      bold: false
+      underline: false
+      include_placeholder: true
+    name: drop_down_select_tenants
+    layout_properties: {grid_position: 'LGJIGW,JVXQWI'}
+    event_bindings: {change: drop_down_select_tenants_change}
+- type: Spacer
+  properties: {height: 6}
+  name: spacer_2
+  layout_properties:
+    col_widths: {}
+    grid_position: GROLIZ,ALQZZX
+- type: Label
+  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:Black',
+    visible: true, text: Payment Report, font_size: 20, font: '', spacing_above: small,
+    icon_align: left, spacing_below: small, italic: false, background: 'theme:Secondary
+      700', bold: false, underline: false, icon: ''}
+  name: label_1
+  layout_properties:
+    col_widths: {}
+    grid_position: SYAYHO,ZZHGGD
+- type: DataGrid
+  properties:
+    role: null
+    columns:
+    - {id: PUDGZL, title: Date, data_key: PaymentDate, expand: true, width: '100'}
+    - {id: BOFEUR, title: Tenant, data_key: Tenant, expand: true, width: '100'}
+    - {id: PXYXLI, title: Item, data_key: Item, expand: true, width: '100'}
+    - {id: MILMPA, title: Amount Due, data_key: AmountDue, expand: true, width: '100'}
+    - {id: MFGXVH, title: Amount Paid, data_key: AmountPaid, expand: true, width: '100'}
+    - {id: XCJDON, title: Balance, data_key: Balance, expand: true, width: '100'}
+    auto_header: true
+    tooltip: ''
+    border: ''
+    foreground: theme:Black
+    rows_per_page: 0
+    visible: true
+    wrap_on: never
+    show_page_controls: true
+    spacing_above: small
+    spacing_below: small
+    background: ''
+  name: data_grid_1
+  layout_properties: {grid_position: 'BFAOCB,JYBSEJ'}
+  components:
+  - type: RepeatingPanel
+    properties: {role: null, tooltip: '', border: '', foreground: 'theme:Black', items: null,
+      visible: true, spacing_above: none, spacing_below: none, item_template: frm_PaymentReport.RowTemplate7,
+      background: ''}
+    name: repeating_panel_1
+    layout_properties: {}
+  - type: DataRowPanel
+    properties: {}
+    name: data_row_panel_1
+    layout_properties: {}
+    components:
+    - type: Label
+      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
+        visible: true, text: Total (Kshs), font_size: null, font: '', spacing_above: small,
+        icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
+        underline: false, icon: ''}
+      name: label_3
+      layout_properties: {column: PXYXLI}
+    - type: TextBox
+      properties: {role: null, align: left, hide_text: false, tooltip: '', placeholder: '',
+        border: '', enabled: true, foreground: 'theme:Black', visible: true, text: '',
+        font_size: null, font: '', spacing_above: small, type: text, spacing_below: small,
+        italic: false, background: '', bold: true, underline: false}
+      name: text_box_1
+      layout_properties: {column: MILMPA}
+    - type: TextBox
+      properties: {role: null, align: left, hide_text: false, tooltip: '', placeholder: '',
+        border: '', enabled: true, foreground: 'theme:Black', visible: true, text: '',
+        font_size: null, font: '', spacing_above: small, type: text, spacing_below: small,
+        italic: false, background: '', bold: true, underline: false}
+      name: text_box_2
+      layout_properties: {column: MFGXVH}
+    - type: TextBox
+      properties: {role: null, align: left, hide_text: false, tooltip: '', placeholder: '',
+        border: '', enabled: true, foreground: 'theme:Black', visible: true, text: '',
+        font_size: null, font: '', spacing_above: small, type: text, spacing_below: small,
+        italic: false, background: '', bold: true, underline: false}
+      name: text_box_3
+      layout_properties: {column: XCJDON}
+    - type: Label
+      properties: {}
+      name: label_4
+      layout_properties: {column: PUDGZL}
+    - type: Label
+      properties: {}
+      name: label_5
+      layout_properties: {column: BOFEUR}
+is_package: true

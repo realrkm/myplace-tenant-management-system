@@ -1,0 +1,60 @@
+container:
+  type: ColumnPanel
+  properties: {col_widths: '{}'}
+components:
+- type: Label
+  properties: {role: null, align: right, tooltip: '', border: '', foreground: '',
+    visible: true, text: '', font_size: null, font: '', spacing_above: small, icon_align: left,
+    spacing_below: small, italic: false, background: '', bold: false, underline: false,
+    icon: ''}
+  name: label_2
+  layout_properties: {grid_position: 'XZICJH,XPSZXX'}
+- type: Label
+  properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:Black',
+    visible: true, text: House / Unit Report, font_size: 14, font: '', spacing_above: small,
+    icon_align: left, spacing_below: small, italic: false, background: 'theme:Secondary
+      700', bold: false, underline: false, icon: ''}
+  name: label_1
+  layout_properties:
+    col_widths: {}
+    grid_position: RXLOOL,SFNEYP
+- type: DataGrid
+  properties:
+    role: null
+    columns:
+    - {id: KTSAUN, title: House, data_key: HouseNo, expand: true}
+    - {id: PKJPAC, title: Token, data_key: TokenNo, expand: true}
+    - {id: FNOFKM, title: Meter, data_key: WaterMeterNo, expand: true}
+    - {id: JDOZCO, title: Rent, data_key: RentAmount, expand: true}
+    - {id: NDSTXF, title: Rent Dep, data_key: RentDeposit, expand: true}
+    - {id: HCAGCB, title: Water (M3), data_key: WaterPerM3, expand: true}
+    - {id: GGEWYD, title: Water Dep, data_key: WaterDeposit, expand: true}
+    - {id: FKGMYP, title: Garbage, data_key: Garbage, expand: true}
+    - {id: CSVGSK, title: Vacant, data_key: Vacant, expand: true}
+    auto_header: true
+    tooltip: ''
+    border: ''
+    foreground: theme:Black
+    rows_per_page: 0
+    visible: true
+    wrap_on: never
+    show_page_controls: false
+    spacing_above: small
+    spacing_below: small
+    background: ''
+  name: data_grid_1
+  layout_properties: {grid_position: 'HTKRCV,AFSSVH'}
+  components:
+  - type: RepeatingPanel
+    properties: {role: null, tooltip: '', border: solid, foreground: 'theme:Black',
+      items: null, visible: true, spacing_above: none, spacing_below: none, item_template: frm_HouseReport.RowTemplate6,
+      background: ''}
+    name: repeating_panel_1
+    layout_properties: {}
+- type: Spacer
+  properties: {height: 32}
+  name: spacer_3
+  layout_properties:
+    col_widths: {}
+    grid_position: HFUENV,QZJARM
+is_package: true

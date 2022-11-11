@@ -1,0 +1,326 @@
+container:
+  type: ColumnPanel
+  properties: {role: null, tooltip: '', border: '', foreground: '', visible: true,
+    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
+    spacing_below: small, background: 'theme:White'}
+components:
+- type: Spacer
+  properties: {height: 49}
+  name: spacer_2
+  layout_properties: {grid_position: 'JKTHUQ,FIFQYM'}
+- type: ColumnPanel
+  properties: {role: card, tooltip: '', border: solid, foreground: '', visible: true,
+    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
+    spacing_below: small, background: ''}
+  name: card_1_copy
+  layout_properties:
+    col_widths: {}
+    grid_position: CIOIMV,DDEHTL
+  components:
+  - type: Label
+    properties: {role: text, align: right, tooltip: '', border: '', foreground: '',
+      visible: true, text: Original, font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
+      underline: false, icon: ''}
+    name: label_1_copy_2
+    layout_properties:
+      col_widths: {}
+      grid_position: VDHHOV,XADMOE
+  - type: Label
+    properties: {role: text, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'TENANT MANAGEMENT SYSTEM
+
+
+        Water Billing Schedule', font_size: 12, font: '', spacing_above: small, icon_align: left,
+      spacing_below: small, italic: false, background: '', bold: false, underline: false,
+      icon: ''}
+    name: label_1_copy_8
+    layout_properties: {grid_position: 'JCRAKK,EZUQLI'}
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'House / Unit :', font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1_copy_9
+    layout_properties:
+      col_widths: {}
+      grid_position: MRCCVE,EHPGXL
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 12,
+      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_House
+    layout_properties: {grid_position: 'MRCCVE,XIAPSX'}
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'Period :', font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1_copy_10
+    layout_properties:
+      col_widths: {}
+      grid_position: MRCCVE,RYNFXL
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 12,
+      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_Period
+    layout_properties:
+      col_widths: {}
+      grid_position: MRCCVE,XAKGUI
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'Current Reading (M3):', font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1_copy_11
+    layout_properties:
+      col_widths: {}
+      grid_position: ZQGPCT,QEBBGM
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 12,
+      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_Current
+    layout_properties:
+      col_widths: {}
+      grid_position: ZQGPCT,GTZLDH
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'Previous Reading (M3) :', font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1_copy_12
+    layout_properties:
+      col_widths: {}
+      grid_position: CYBNIV,CCMHBI
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 12,
+      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_Previous
+    layout_properties:
+      col_widths: {}
+      grid_position: CYBNIV,JUUFQQ
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'Consumption (M3):', font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1_copy_13
+    layout_properties:
+      col_widths: {}
+      grid_position: IAOHLS,MYBFZL
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 12,
+      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_Consumption
+    layout_properties:
+      col_widths: {}
+      grid_position: IAOHLS,YWAQDW
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'Bill (Kshs) :', font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1_copy_14
+    layout_properties:
+      col_widths: {}
+      grid_position: RJZGMR,EIIVBG
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 12,
+      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_Total
+    layout_properties:
+      col_widths: {}
+      grid_position: RJZGMR,GUUIXH
+  - type: Label
+    properties: {role: text, align: left, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'Kindly settle your above water bill and garbage charges
+        together with your rent for next month.
+
+
+        Yours.
+
+        Management', font_size: 12, font: '', spacing_above: small, icon_align: left,
+      spacing_below: small, italic: false, background: '', bold: false, underline: false,
+      icon: ''}
+    name: label_1_copy_15
+    layout_properties:
+      col_widths: {}
+      grid_position: MSQGPG,VOVRPH
+- type: Spacer
+  properties: {height: 4}
+  name: spacer_1_copy
+  layout_properties:
+    col_widths: {}
+    grid_position: CNFSIU,JIKMOI
+- type: Image
+  properties: {role: null, vertical_align: center, height: '2', tooltip: '', border: '',
+    foreground: '', visible: true, display_mode: shrink_to_fit, spacing_above: small,
+    source: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAARCAYAAABNaB3sAAADjklEQVR4Xu3cO0gjURjF8S9GJA8LEcUUAQUtFCwEba2trVNbW9ukSWNtbW1tndpO0CKFgoKghYKChY/4Sty9uxi8mdE5UUkY5z/lcObG+c3Nl5OFTer172EcCCCAAAIIIIAAAokRSFEAE/OsuVEEEEAAAQQQQOCfAAWQjYAAAggggAACCCRMgAKYsAfO7SKAAAIIIIAAAhRA9gACCCCAAAIIIJAwAQpgwh44t4sAAggggAACCFAA2QMIIIAAAggggEDCBD4tgM1m0+r1ukeSy+UslUp559Sc+8WZ+/v7yPXCctls1vr6+rxrfzrnFr+7u/NeI+x1yZl918Xtg/e/QJTJZCydTgfefmru+fnZnp6eWte7Per2avvx1ZxbJ5/PR67XrdzLy4s9Pj56f0/Y39eNXNhMaDQa9vDwEPle/y05dQb2Ksfs/f7M+i2fDepMdfPUzcu346dnqrpet2Zq+2fDR6/bjZmqzvLvzF53f58WwNPTUxsfH/eG+OXlpY2MjHjnwnLn5+dWKBS83NXVlY2Ojnrn1NzZ2ZkVi0XvWreR26HU3MnJiU1MTAQ+0NvLrZo7OjqyqampyPXU3MHBgU1PT0eu91FuYGDAe/PWajWbnZ0NrKfmBgcHvXK8v79vc3NzgfXU3PDwsF1fX7eu393dtYWFhcB6am59fd3W1tZa14+NjdnFxUVgPTW3sbFhq6urrevdPru9vQ2sp+Y2NzdtZWXFuz7sJzjV3NbWlpVKpcj11Nz29rYtLy9HrheWc4Ozv7/fu7ZardrS0pJ3Ts25L53uC8H7Y2dnxxYXF71zau7m5sbcvnx/7O3t2fz8vHdOzbl9OzQ05F17eHhoMzMz3jk1p85UNafOVDWnzlQ1p85UNafOVDXH7P2/jcvlslUqldaenpyctOPj4y/PVGavef/o8QbZq9nrXp8C2LadKYDhRVEtdmpOLXZqTh0uak4tdmpOLXZqTi12aq5XQyisKKrFTs2pxU7NqcVOzanFTs2pxU7NqcVOzanFTs2pxU7NUQApgG+1IOxLujpT1VyvZm9kAQxUfU4ggAACCCCAAAIIxF6A/wQS+0fIDSCAAAIIIIAAAp0JUAA78yKNAAIIIIAAAgjEXoACGPtHyA0ggAACCCCAAAKdCVAAO/MijQACCCCAAAIIxF6AAhj7R8gNIIAAAggggAACnQlQADvzIo0AAggggAACCMRe4A8EZEAKzVXQ+AAAAABJRU5ErkJggg==',
+    spacing_below: small, background: '', horizontal_align: center}
+  name: image_1
+  layout_properties: {grid_position: 'EZLMDI,NIIAPA'}
+- type: Spacer
+  properties: {height: 4}
+  name: spacer_1
+  layout_properties: {grid_position: 'JSVNDO,LZNBRE'}
+- type: ColumnPanel
+  properties: {role: card, tooltip: '', border: solid, foreground: '', visible: true,
+    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
+    spacing_below: small, background: ''}
+  name: card_1_copy_2
+  layout_properties:
+    col_widths: {}
+    grid_position: FUYGPB,INCRJN
+  components:
+  - type: Label
+    properties: {role: text, align: right, tooltip: '', border: '', foreground: '',
+      visible: true, text: Duplicate, font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
+      underline: false, icon: ''}
+    name: label_1_copy
+    layout_properties:
+      col_widths: {}
+      grid_position: JSNWHF,QCENPS
+  - type: Label
+    properties: {role: text, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'TENANT MANAGEMENT SYSTEM
+
+
+        Water Billing Schedule', font_size: 12, font: '', spacing_above: small, icon_align: left,
+      spacing_below: small, italic: false, background: '', bold: false, underline: false,
+      icon: ''}
+    name: label_1_copy_16
+    layout_properties: {grid_position: 'JCRAKK,EZUQLI'}
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'House / Unit :', font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1_copy_17
+    layout_properties:
+      col_widths: {}
+      grid_position: MRCCVE,EHPGXL
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 12,
+      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_House_copy
+    layout_properties: {grid_position: 'MRCCVE,XIAPSX'}
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'Period :', font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1_copy_18
+    layout_properties:
+      col_widths: {}
+      grid_position: MRCCVE,RYNFXL
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 12,
+      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_Period_copy
+    layout_properties:
+      col_widths: {}
+      grid_position: MRCCVE,XAKGUI
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'Current Reading (M3):', font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1_copy_19
+    layout_properties:
+      col_widths: {}
+      grid_position: ZQGPCT,QEBBGM
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 12,
+      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_Current_copy
+    layout_properties:
+      col_widths: {}
+      grid_position: ZQGPCT,GTZLDH
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'Previous Reading (M3) :', font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1_copy_20
+    layout_properties:
+      col_widths: {}
+      grid_position: CYBNIV,CCMHBI
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 12,
+      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_Previous_copy
+    layout_properties:
+      col_widths: {}
+      grid_position: CYBNIV,JUUFQQ
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'Consumption (M3):', font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1_copy_21
+    layout_properties:
+      col_widths: {}
+      grid_position: IAOHLS,MYBFZL
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 12,
+      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_Consumption_copy
+    layout_properties:
+      col_widths: {}
+      grid_position: IAOHLS,YWAQDW
+  - type: Label
+    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'Bill (Kshs) :', font_size: 12, font: '', spacing_above: small,
+      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
+      underline: false, icon: ''}
+    name: label_1_copy_22
+    layout_properties:
+      col_widths: {}
+      grid_position: RJZGMR,EIIVBG
+  - type: TextBox
+    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
+      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 12,
+      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false}
+    name: txt_Total_copy
+    layout_properties:
+      col_widths: {}
+      grid_position: RJZGMR,GUUIXH
+  - type: Label
+    properties: {role: text, align: left, tooltip: '', border: solid, foreground: '',
+      visible: true, text: 'Kindly settle your above water bill and garbage charges
+        together with your rent for next month.
+
+
+        Yours.
+
+        Management', font_size: 12, font: '', spacing_above: small, icon_align: left,
+      spacing_below: small, italic: false, background: '', bold: false, underline: false,
+      icon: ''}
+    name: label_1_copy_23
+    layout_properties:
+      col_widths: {}
+      grid_position: MSQGPG,VOVRPH
+is_package: true
