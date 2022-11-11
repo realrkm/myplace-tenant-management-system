@@ -13,10 +13,10 @@ services:
 startup: {type: form, module: Main}
 package_name: Tenant_Management_System
 allow_embedding: false
-name: Clone of Tenant Management System
+name: MyPlace Tenant Management System
 runtime_options: {version: 2, client_version: '3', server_version: python3-sandbox,
   server_spec: null}
-metadata: {title: Tenant Management System -TMS, logo_img: 'asset:Screenshot_2022-03-17-08-19-29-74~2.jpg'}
+metadata: {title: MyPlace TMS, logo_img: 'asset:Screenshot_2022-03-17-08-19-29-74~2.jpg'}
 startup_form: null
 native_deps: {head_html: "<script>\n  function replaceBanner(){\n    var els = [].slice.apply(document.getElementsByClassName(\"\
     anvil-show-banner\"));\n    for (var i = 0; i < els.length; i++) {\n      els[i].className\
