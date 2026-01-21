@@ -1,1025 +1,689 @@
-container:
-  type: ColumnPanel
-  properties: {role: null, tooltip: '', border: '', foreground: '', visible: true,
-    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{"IJVPJR":55}',
-    spacing_below: small, background: 'theme:White'}
 components:
-- type: ColumnPanel
-  properties: {role: null, tooltip: '', border: solid, foreground: '', visible: true,
-    wrap_on: never, col_spacing: medium, spacing_above: small, col_widths: '{"JVSDJC":10,"OJDVKC":20,"GXKTYF":10,"VCWJCW":20,"GQVSID":10,"RKSLXH":20,"TSDXGF":10,"LSTAWV":20}',
-    spacing_below: small, background: ''}
-  name: card_1
-  layout_properties: {grid_position: 'EYYLRP,NSXBDT'}
-  components:
-  - type: RichText
-    properties: {role: null, align: center, tooltip: '', enable_slots: true, border: '',
-      foreground: '', visible: true, font_size: 10, content: "         RECEIPT\n \
-        \                                                                       \n\
-        \                                                    TENANT MANAGEMENT SYSTEM\
-        \                                        Original", font: '', spacing_above: small,
-      spacing_below: small, data: null, background: '', format: plain_text}
+- components:
+  - layout_properties: {grid_position: 'PJSQGE,HESVWR'}
     name: rich_text_1
-    layout_properties: {grid_position: 'PJSQGE,HESVWR'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: ' Date: ', font_size: 10, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Gray
-        300', bold: false, underline: false, icon: ''}
-    name: label_Date
-    layout_properties: {grid_position: 'MPCTFN,GQVSID'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: '', font_size: 10, font: '', spacing_above: small, icon_align: left,
-      spacing_below: small, italic: false, background: '', bold: false, underline: false,
-      icon: ''}
-    name: lbl_Date
-    layout_properties: {grid_position: 'MPCTFN,RKSLXH'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: 'Receipt No: ', font_size: 10, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Gray
-        300', bold: false, underline: false, icon: ''}
-    name: label_receiptNo
-    layout_properties: {grid_position: 'MPCTFN,TSDXGF'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: '', font_size: 10, font: '', spacing_above: small, icon_align: left,
-      spacing_below: small, italic: false, background: '', bold: false, underline: false,
-      icon: ''}
-    name: lbl_ReceiptNo
-    layout_properties: {grid_position: 'MPCTFN,LSTAWV'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: 'Tenant:', font_size: 10, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Gray
-        300', bold: false, underline: false, icon: ''}
-    name: label_Tenant
-    layout_properties: {grid_position: 'CIJDVL,JVSDJC'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: '', font_size: 10, font: '', spacing_above: small, icon_align: left,
-      spacing_below: small, italic: false, background: '', bold: false, underline: false,
-      icon: ''}
-    name: lbl_TenantName
-    layout_properties: {grid_position: 'CIJDVL,OJDVKC'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: ' Period: ', font_size: 10, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Gray
-        300', bold: false, underline: false, icon: ''}
-    name: label_Period
-    layout_properties:
-      col_widths: {}
-      grid_position: CIJDVL,GXKTYF
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: '', font_size: 10, font: '', spacing_above: small, icon_align: left,
-      spacing_below: small, italic: false, background: '', bold: false, underline: false,
-      icon: ''}
-    name: lbl_Period
-    layout_properties:
-      col_widths: {}
-      grid_position: CIJDVL,VCWJCW
-  - type: DataGrid
     properties:
-      role: null
-      columns:
-      - {id: QSRPEV, title: Column 1, data_key: ''}
-      - {id: AOZKJM, title: Column 2, data_key: '', expand: true}
-      - {id: NOBOUX, title: Column 3, data_key: '', expand: true}
-      - {id: CKUPEL, title: Column 4, data_key: '', expand: true}
-      auto_header: false
-      tooltip: ''
+      align: center
+      background: ''
       border: ''
+      content: "         RECEIPT\n                                                                        \n                                                    TENANT MANAGEMENT SYSTEM                                        Original"
+      data: null
+      enable_slots: true
+      font: ''
+      font_size: 10
       foreground: ''
-      rows_per_page: 20
-      visible: true
-      wrap_on: never
-      show_page_controls: false
+      format: plain_text
+      role: null
       spacing_above: small
       spacing_below: small
-      background: ''
-    name: data_grid_2
-    layout_properties: {grid_position: 'ZCFIHD,AKMUNX'}
-    components:
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: 'theme:Gray
-          300', bold: false, underline: false}
-      name: data_row_panel_title
-      layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: Description, font_size: 11, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
+      tooltip: ''
+      visible: true
+    type: RichText
+  - layout_properties: {grid_position: 'MPCTFN,GQVSID'}
+    name: label_Date
+    properties: {align: center, background: 'theme:Gray 300', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Date: ', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'MPCTFN,RKSLXH'}
+    name: lbl_Date
+    properties: {align: center, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'MPCTFN,TSDXGF'}
+    name: label_receiptNo
+    properties: {align: center, background: 'theme:Gray 300', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Receipt No: ', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'MPCTFN,LSTAWV'}
+    name: lbl_ReceiptNo
+    properties: {align: center, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'CIJDVL,JVSDJC'}
+    name: label_Tenant
+    properties: {align: center, background: 'theme:Gray 300', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Tenant:', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'CIJDVL,OJDVKC'}
+    name: lbl_TenantName
+    properties: {align: center, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
+      col_widths: {}
+      grid_position: CIJDVL,GXKTYF
+    name: label_Period
+    properties: {align: center, background: 'theme:Gray 300', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Period: ', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
+      col_widths: {}
+      grid_position: CIJDVL,VCWJCW
+    name: lbl_Period
+    properties: {align: center, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+    type: Label
+  - components:
+    - components:
+      - layout_properties: {column: QSRPEV}
         name: label_4
-        layout_properties: {column: QSRPEV}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: Amount Due, font_size: 11, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: 11, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Description, tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM}
         name: label_6
-        layout_properties: {column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: Amount Paid, font_size: 11, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: 11, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Amount Due, tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX}
         name: label_8
-        layout_properties: {column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: Balance, font_size: 11, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: 11, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Amount Paid, tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL}
         name: label_9
-        layout_properties: {column: CKUPEL}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_balBF
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: 11, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Balance, tooltip: '', underline: false, visible: true}
+        type: Label
       layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+      name: data_row_panel_title
+      properties: {align: left, auto_display_data: true, background: 'theme:Gray 300', bold: false, border: '', font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
         name: lbl_BalBFAmountDue
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' ', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
         name: lbl_BalBFAmountPaid
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '   ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' ', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
         name: lbl_BalBFBal
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Balance B/F', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '   ', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
         name: lbl_BalBF
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_rent
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Balance B/F', tooltip: '', underline: false, visible: true}
+        type: Label
       layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+      name: data_row_panel_balBF
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
         name: lbl_RentDue
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Rent', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
         name: lbl_Rent
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Rent', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
         name: lbl_RentPaid
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
         name: lbl_RentBal
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_water
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
       layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Water', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+      name: data_row_panel_rent
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
         name: lbl_Water
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Water', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
         name: lbl_WaterDue
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,WYGEZZ'}
         name: lbl_WaterPaid
-        layout_properties: {grid_position: 'GSUUXT,WYGEZZ', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
         name: lbl_WaterBal
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_garbage
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
       layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Garbage', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+      name: data_row_panel_water
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
         name: lbl_Garbage
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Garbage', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
         name: lbl_GarbageDue
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
         name: lbl_GarbagePaid
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
         name: lbl_GarbageBal
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_rentDeposit
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
       layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Rent Deposit
-
-            ', font_size: null, font: '', spacing_above: small, icon_align: left,
-          spacing_below: small, italic: false, background: '', bold: false, underline: false,
-          icon: ''}
+      name: data_row_panel_garbage
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
         name: lbl_RentDeposit
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties:
+          align: left
+          background: ''
+          bold: false
+          border: ''
+          font: ''
+          font_size: null
+          foreground: ''
+          icon: ''
+          icon_align: left
+          italic: false
+          role: null
+          spacing_above: small
+          spacing_below: small
+          text: |2
+             Rent Deposit
+          tooltip: ''
+          underline: false
+          visible: true
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
         name: lbl_RentDepositBal
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
         name: lbl_RentDepositPaid
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
         name: lbl_RentDepositDue
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_waterDeposit
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
       layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Water Deposit', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+      name: data_row_panel_rentDeposit
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
         name: lbl_WaterDeposit
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Water Deposit', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
         name: lbl_WaterDepositBal
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
         name: lbl_WaterDepositPaid
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
         name: lbl_WaterDepositDue
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_tenancyAgreement
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
       layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Tenancy Agreement', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+      name: data_row_panel_waterDeposit
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
         name: lbl_TenancyAgreement
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Tenancy Agreement', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
         name: lbl_TenancyAgreementBal
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
         name: lbl_TenancyAgreementPaid
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
         name: lbl_TenancyAgreementDue
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_repair
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties: {}
+      name: data_row_panel_tenancyAgreement
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
+        name: lbl_RepairPaid
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
+        name: lbl_Repair
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Repair', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
+        name: lbl_RepairDue
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
+        name: lbl_RepairBal
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
       layout_properties:
         col_widths: {}
         grid_position: GGNPTB,MAQKGH
-      components:
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_RepairPaid
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Repair', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_Repair
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_RepairDue
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_RepairBal
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_penalty
+      name: data_row_panel_repair
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
+        name: lbl_Penalty
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Penalty', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
+        name: lbl_PenaltyDue
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
+        name: lbl_PenaltyPaid
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
+        name: lbl_PenaltyBal
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
       layout_properties:
         col_widths: {}
         grid_position: BOTRXV,PZOIAU
-      components:
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Penalty', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_Penalty
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_PenaltyDue
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_PenaltyPaid
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_PenaltyBal
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_total
-      layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
+      name: data_row_panel_penalty
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
         name: lbl_TotalPaid
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: 'Total (Kshs) ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' ', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
         name: lbl_Total
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
+        properties: {align: left, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Total (Kshs) ', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
         name: lbl_TotalDue
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' ', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
         name: lbl_TotalBal
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-- type: Spacer
-  properties: {height: 32}
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' ', tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties: {}
+      name: data_row_panel_total
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: '', font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    layout_properties: {grid_position: 'ZCFIHD,AKMUNX'}
+    name: data_grid_2
+    properties:
+      auto_header: false
+      background: ''
+      border: ''
+      columns:
+      - {data_key: '', id: QSRPEV, title: Column 1}
+      - {data_key: '', expand: true, id: AOZKJM, title: Column 2}
+      - {data_key: '', expand: true, id: NOBOUX, title: Column 3}
+      - {data_key: '', expand: true, id: CKUPEL, title: Column 4}
+      foreground: ''
+      role: null
+      rows_per_page: 20
+      show_page_controls: false
+      spacing_above: small
+      spacing_below: small
+      tooltip: ''
+      visible: true
+      wrap_on: never
+    type: DataGrid
+  layout_properties: {grid_position: 'EYYLRP,NSXBDT'}
+  name: card_1
+  properties: {background: '', border: solid, col_spacing: medium, col_widths: '{"JVSDJC":10,"OJDVKC":20,"GXKTYF":10,"VCWJCW":20,"GQVSID":10,"RKSLXH":20,"TSDXGF":10,"LSTAWV":20}', foreground: '', role: null, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: never}
+  type: ColumnPanel
+- layout_properties: {grid_position: 'BVXJBI,QTVSBE'}
   name: spacer_1
-  layout_properties: {grid_position: 'BVXJBI,QTVSBE'}
-- type: Image
-  properties: {role: null, vertical_align: center, height: '1', tooltip: '', border: '',
-    foreground: '', visible: true, display_mode: zoom_to_fill, spacing_above: small,
-    source: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAARCAYAAABNaB3sAAADjklEQVR4Xu3cO0gjURjF8S9GJA8LEcUUAQUtFCwEba2trVNbW9ukSWNtbW1tndpO0CKFgoKghYKChY/4Sty9uxi8mdE5UUkY5z/lcObG+c3Nl5OFTer172EcCCCAAAIIIIAAAokRSFEAE/OsuVEEEEAAAQQQQOCfAAWQjYAAAggggAACCCRMgAKYsAfO7SKAAAIIIIAAAhRA9gACCCCAAAIIIJAwAQpgwh44t4sAAggggAACCFAA2QMIIIAAAggggEDCBD4tgM1m0+r1ukeSy+UslUp559Sc+8WZ+/v7yPXCctls1vr6+rxrfzrnFr+7u/NeI+x1yZl918Xtg/e/QJTJZCydTgfefmru+fnZnp6eWte7Per2avvx1ZxbJ5/PR67XrdzLy4s9Pj56f0/Y39eNXNhMaDQa9vDwEPle/y05dQb2Ksfs/f7M+i2fDepMdfPUzcu346dnqrpet2Zq+2fDR6/bjZmqzvLvzF53f58WwNPTUxsfH/eG+OXlpY2MjHjnwnLn5+dWKBS83NXVlY2Ojnrn1NzZ2ZkVi0XvWreR26HU3MnJiU1MTAQ+0NvLrZo7OjqyqampyPXU3MHBgU1PT0eu91FuYGDAe/PWajWbnZ0NrKfmBgcHvXK8v79vc3NzgfXU3PDwsF1fX7eu393dtYWFhcB6am59fd3W1tZa14+NjdnFxUVgPTW3sbFhq6urrevdPru9vQ2sp+Y2NzdtZWXFuz7sJzjV3NbWlpVKpcj11Nz29rYtLy9HrheWc4Ozv7/fu7ZardrS0pJ3Ts25L53uC8H7Y2dnxxYXF71zau7m5sbcvnx/7O3t2fz8vHdOzbl9OzQ05F17eHhoMzMz3jk1p85UNafOVDWnzlQ1p85UNafOVDXH7P2/jcvlslUqldaenpyctOPj4y/PVGavef/o8QbZq9nrXp8C2LadKYDhRVEtdmpOLXZqTh0uak4tdmpOLXZqTi12aq5XQyisKKrFTs2pxU7NqcVOzanFTs2pxU7NqcVOzanFTs2pxU7NUQApgG+1IOxLujpT1VyvZm9kAQxUfU4ggAACCCCAAAIIxF6A/wQS+0fIDSCAAAIIIIAAAp0JUAA78yKNAAIIIIAAAgjEXoACGPtHyA0ggAACCCCAAAKdCVAAO/MijQACCCCAAAIIxF6AAhj7R8gNIIAAAggggAACnQlQADvzIo0AAggggAACCMRe4A8EZEAKzVXQ+AAAAABJRU5ErkJggg==',
-    spacing_below: small, background: '', horizontal_align: center}
+  properties: {height: 32}
+  type: Spacer
+- layout_properties: {grid_position: 'XUYNHX,IJVPJR'}
   name: image_1
-  layout_properties: {grid_position: 'XUYNHX,IJVPJR'}
-- type: Spacer
-  properties: {visible: true, spacing_above: small, spacing_below: small, height: '32',
-    tooltip: ''}
+  properties: {background: '', border: '', display_mode: zoom_to_fill, foreground: '', height: '1', horizontal_align: center, role: null, source: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAARCAYAAABNaB3sAAADjklEQVR4Xu3cO0gjURjF8S9GJA8LEcUUAQUtFCwEba2trVNbW9ukSWNtbW1tndpO0CKFgoKghYKChY/4Sty9uxi8mdE5UUkY5z/lcObG+c3Nl5OFTer172EcCCCAAAIIIIAAAokRSFEAE/OsuVEEEEAAAQQQQOCfAAWQjYAAAggggAACCCRMgAKYsAfO7SKAAAIIIIAAAhRA9gACCCCAAAIIIJAwAQpgwh44t4sAAggggAACCFAA2QMIIIAAAggggEDCBD4tgM1m0+r1ukeSy+UslUp559Sc+8WZ+/v7yPXCctls1vr6+rxrfzrnFr+7u/NeI+x1yZl918Xtg/e/QJTJZCydTgfefmru+fnZnp6eWte7Per2avvx1ZxbJ5/PR67XrdzLy4s9Pj56f0/Y39eNXNhMaDQa9vDwEPle/y05dQb2Ksfs/f7M+i2fDepMdfPUzcu346dnqrpet2Zq+2fDR6/bjZmqzvLvzF53f58WwNPTUxsfH/eG+OXlpY2MjHjnwnLn5+dWKBS83NXVlY2Ojnrn1NzZ2ZkVi0XvWreR26HU3MnJiU1MTAQ+0NvLrZo7OjqyqampyPXU3MHBgU1PT0eu91FuYGDAe/PWajWbnZ0NrKfmBgcHvXK8v79vc3NzgfXU3PDwsF1fX7eu393dtYWFhcB6am59fd3W1tZa14+NjdnFxUVgPTW3sbFhq6urrevdPru9vQ2sp+Y2NzdtZWXFuz7sJzjV3NbWlpVKpcj11Nz29rYtLy9HrheWc4Ozv7/fu7ZardrS0pJ3Ts25L53uC8H7Y2dnxxYXF71zau7m5sbcvnx/7O3t2fz8vHdOzbl9OzQ05F17eHhoMzMz3jk1p85UNafOVDWnzlQ1p85UNafOVDXH7P2/jcvlslUqldaenpyctOPj4y/PVGavef/o8QbZq9nrXp8C2LadKYDhRVEtdmpOLXZqTh0uak4tdmpOLXZqTi12aq5XQyisKKrFTs2pxU7NqcVOzanFTs2pxU7NqcVOzanFTs2pxU7NUQApgG+1IOxLujpT1VyvZm9kAQxUfU4ggAACCCCAAAIIxF6A/wQS+0fIDSCAAAIIIIAAAp0JUAA78yKNAAIIIIAAAgjEXoACGPtHyA0ggAACCCCAAAKdCVAAO/MijQACCCCAAAIIxF6AAhj7R8gNIIAAAggggAACnQlQADvzIo0AAggggAACCMRe4A8EZEAKzVXQ+AAAAABJRU5ErkJggg==', spacing_above: small, spacing_below: small, tooltip: '', vertical_align: center, visible: true}
+  type: Image
+- layout_properties: {grid_position: 'RHNGCJ,YMMKVE'}
   name: spacer_2
-  layout_properties: {grid_position: 'RHNGCJ,YMMKVE'}
-- type: ColumnPanel
-  properties: {role: null, tooltip: '', border: solid, foreground: '', visible: true,
-    wrap_on: never, col_spacing: medium, spacing_above: small, col_widths: '{"JVSDJC":10,"OJDVKC":20,"GXKTYF":10,"VCWJCW":20,"GQVSID":10,"RKSLXH":20,"TSDXGF":10,"LSTAWV":20}',
-    spacing_below: small, background: ''}
-  name: card_1_copy
+  properties: {height: '32', spacing_above: small, spacing_below: small, tooltip: '', visible: true}
+  type: Spacer
+- components:
+  - layout_properties: {grid_position: 'PJSQGE,HESVWR'}
+    name: rich_text_1_copy
+    properties:
+      align: center
+      background: ''
+      border: ''
+      content: "         RECEIPT\n                                                                        \n                                                    TENANT MANAGEMENT SYSTEM                                        Duplicate"
+      data: null
+      enable_slots: true
+      font: ''
+      font_size: 10
+      foreground: ''
+      format: plain_text
+      role: null
+      spacing_above: small
+      spacing_below: small
+      tooltip: ''
+      visible: true
+    type: RichText
+  - layout_properties: {grid_position: 'MPCTFN,GQVSID'}
+    name: label_Date_copy
+    properties: {align: center, background: 'theme:Gray 300', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Date: ', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'MPCTFN,RKSLXH'}
+    name: lbl_Date_copy
+    properties: {align: center, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'MPCTFN,TSDXGF'}
+    name: label_receiptNo_copy
+    properties: {align: center, background: 'theme:Gray 300', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Receipt No: ', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'MPCTFN,LSTAWV'}
+    name: lbl_ReceiptNo_copy
+    properties: {align: center, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'CIJDVL,JVSDJC'}
+    name: label_Tenant_copy
+    properties: {align: center, background: 'theme:Gray 300', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Tenant:', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'CIJDVL,OJDVKC'}
+    name: lbl_TenantName_copy
+    properties: {align: center, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
+      col_widths: {}
+      grid_position: CIJDVL,GXKTYF
+    name: label_Period_copy
+    properties: {align: center, background: 'theme:Gray 300', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Period: ', tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
+      col_widths: {}
+      grid_position: CIJDVL,VCWJCW
+    name: lbl_Period_copy
+    properties: {align: center, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+    type: Label
+  - components:
+    - components:
+      - layout_properties: {column: QSRPEV}
+        name: label_4_copy
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Description, tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM}
+        name: label_6_copy
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Amount Due, tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX}
+        name: label_8_copy
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Amount Paid, tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL}
+        name: label_9_copy
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Balance, tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties: {}
+      name: data_row_panel_title_copy
+      properties: {align: left, auto_display_data: true, background: 'theme:Gray 300', bold: false, border: '', font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
+        name: lbl_BalBFAmountDue_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' ', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
+        name: lbl_BalBFAmountPaid_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' ', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
+        name: lbl_BalBFBal_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '   ', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
+        name: lbl_BalBF_copy
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Balance B/F', tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties: {}
+      name: data_row_panel_balBF_copy
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
+        name: lbl_RentDue_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
+        name: lbl_Rent_copy
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Rent', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
+        name: lbl_RentPaid_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
+        name: lbl_RentBal_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties: {}
+      name: data_row_panel_rent_copy
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
+        name: lbl_Water_copy
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Water', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
+        name: lbl_WaterDue_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,WYGEZZ'}
+        name: lbl_WaterPaid_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
+        name: lbl_WaterBal_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties: {}
+      name: data_row_panel_water_copy
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
+        name: lbl_Garbage_copy
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Garbage', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
+        name: lbl_GarbageDue_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
+        name: lbl_GarbagePaid_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
+        name: lbl_GarbageBal_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties: {}
+      name: data_row_panel_garbage_copy
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
+        name: lbl_RentDeposit_copy
+        properties:
+          align: left
+          background: ''
+          bold: false
+          border: ''
+          font: ''
+          font_size: null
+          foreground: ''
+          icon: ''
+          icon_align: left
+          italic: false
+          role: null
+          spacing_above: small
+          spacing_below: small
+          text: |2
+             Rent Deposit
+          tooltip: ''
+          underline: false
+          visible: true
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
+        name: lbl_RentDepositBal_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
+        name: lbl_RentDepositPaid_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
+        name: lbl_RentDepositDue_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties: {}
+      name: data_row_panel_rentDeposit_copy
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
+        name: lbl_WaterDeposit_copy
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Water Deposit', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
+        name: lbl_WaterDepositBal_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
+        name: lbl_WaterDepositPaid_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
+        name: lbl_WaterDepositDue_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties: {}
+      name: data_row_panel_waterDeposit_copy
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
+        name: lbl_TenancyAgreement_copy
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Tenancy Agreement', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
+        name: lbl_TenancyAgreementBal_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
+        name: lbl_TenancyAgreementPaid_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
+        name: lbl_TenancyAgreementDue_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties: {}
+      name: data_row_panel_tenancyAgreement_copy
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
+        name: lbl_RepairPaid_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
+        name: lbl_Repair_copy
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Repair', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
+        name: lbl_RepairDue_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
+        name: lbl_RepairBal_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties:
+        col_widths: {}
+        grid_position: GGNPTB,MAQKGH
+      name: data_row_panel_repair_copy
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
+        name: lbl_Penalty_copy
+        properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' Penalty', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
+        name: lbl_PenaltyDue_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
+        name: lbl_PenaltyPaid_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
+        name: lbl_PenaltyBal_copy
+        properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties:
+        col_widths: {}
+        grid_position: BOTRXV,PZOIAU
+      name: data_row_panel_penalty_copy
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: solid, font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    - components:
+      - layout_properties: {column: NOBOUX, grid_position: 'GSUUXT,TNLQYM'}
+        name: lbl_TotalPaid_copy
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' ', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
+        name: lbl_Total_copy
+        properties: {align: left, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Total (Kshs) ', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: AOZKJM, grid_position: 'GSUUXT,MAQCRM'}
+        name: lbl_TotalDue_copy
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' ', tooltip: '', underline: false, visible: true}
+        type: Label
+      - layout_properties: {column: CKUPEL, grid_position: 'GSUUXT,KGNWRO'}
+        name: lbl_TotalBal_copy
+        properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ' ', tooltip: '', underline: false, visible: true}
+        type: Label
+      layout_properties: {}
+      name: data_row_panel_total_copy
+      properties: {align: left, auto_display_data: true, background: '', bold: false, border: '', font: '', font_size: 10, foreground: '', italic: false, item: null, role: null, spacing_above: none, spacing_below: none, tooltip: '', underline: false, visible: true}
+      type: DataRowPanel
+    layout_properties: {grid_position: 'ZCFIHD,AKMUNX'}
+    name: data_grid_2_copy
+    properties:
+      auto_header: false
+      background: ''
+      border: ''
+      columns:
+      - {data_key: '', id: QSRPEV, title: Column 1}
+      - {data_key: '', expand: true, id: AOZKJM, title: Column 2}
+      - {data_key: '', expand: true, id: NOBOUX, title: Column 3}
+      - {data_key: '', expand: true, id: CKUPEL, title: Column 4}
+      foreground: ''
+      role: null
+      rows_per_page: 20
+      show_page_controls: false
+      spacing_above: small
+      spacing_below: small
+      tooltip: ''
+      visible: true
+      wrap_on: never
+    type: DataGrid
   layout_properties:
     col_widths: {}
     grid_position: QFJGQP,FGHSWL
-  components:
-  - type: RichText
-    properties: {role: null, align: center, tooltip: '', enable_slots: true, border: '',
-      foreground: '', visible: true, font_size: 10, content: "         RECEIPT\n \
-        \                                                                       \n\
-        \                                                    TENANT MANAGEMENT SYSTEM\
-        \                                        Duplicate", font: '', spacing_above: small,
-      spacing_below: small, data: null, background: '', format: plain_text}
-    name: rich_text_1_copy
-    layout_properties: {grid_position: 'PJSQGE,HESVWR'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: ' Date: ', font_size: 10, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Gray
-        300', bold: false, underline: false, icon: ''}
-    name: label_Date_copy
-    layout_properties: {grid_position: 'MPCTFN,GQVSID'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: '', font_size: 10, font: '', spacing_above: small, icon_align: left,
-      spacing_below: small, italic: false, background: '', bold: false, underline: false,
-      icon: ''}
-    name: lbl_Date_copy
-    layout_properties: {grid_position: 'MPCTFN,RKSLXH'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: 'Receipt No: ', font_size: 10, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Gray
-        300', bold: false, underline: false, icon: ''}
-    name: label_receiptNo_copy
-    layout_properties: {grid_position: 'MPCTFN,TSDXGF'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: '', font_size: 10, font: '', spacing_above: small, icon_align: left,
-      spacing_below: small, italic: false, background: '', bold: false, underline: false,
-      icon: ''}
-    name: lbl_ReceiptNo_copy
-    layout_properties: {grid_position: 'MPCTFN,LSTAWV'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: 'Tenant:', font_size: 10, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Gray
-        300', bold: false, underline: false, icon: ''}
-    name: label_Tenant_copy
-    layout_properties: {grid_position: 'CIJDVL,JVSDJC'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: '', font_size: 10, font: '', spacing_above: small, icon_align: left,
-      spacing_below: small, italic: false, background: '', bold: false, underline: false,
-      icon: ''}
-    name: lbl_TenantName_copy
-    layout_properties: {grid_position: 'CIJDVL,OJDVKC'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: ' Period: ', font_size: 10, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Gray
-        300', bold: false, underline: false, icon: ''}
-    name: label_Period_copy
-    layout_properties:
-      col_widths: {}
-      grid_position: CIJDVL,GXKTYF
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: solid, foreground: '',
-      visible: true, text: '', font_size: 10, font: '', spacing_above: small, icon_align: left,
-      spacing_below: small, italic: false, background: '', bold: false, underline: false,
-      icon: ''}
-    name: lbl_Period_copy
-    layout_properties:
-      col_widths: {}
-      grid_position: CIJDVL,VCWJCW
-  - type: DataGrid
-    properties:
-      role: null
-      columns:
-      - {id: QSRPEV, title: Column 1, data_key: ''}
-      - {id: AOZKJM, title: Column 2, data_key: '', expand: true}
-      - {id: NOBOUX, title: Column 3, data_key: '', expand: true}
-      - {id: CKUPEL, title: Column 4, data_key: '', expand: true}
-      auto_header: false
-      tooltip: ''
-      border: ''
-      foreground: ''
-      rows_per_page: 20
-      visible: true
-      wrap_on: never
-      show_page_controls: false
-      spacing_above: small
-      spacing_below: small
-      background: ''
-    name: data_grid_2_copy
-    layout_properties: {grid_position: 'ZCFIHD,AKMUNX'}
-    components:
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: 'theme:Gray
-          300', bold: false, underline: false}
-      name: data_row_panel_title_copy
-      layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: Description, font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
-        name: label_4_copy
-        layout_properties: {column: QSRPEV}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: Amount Due, font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
-        name: label_6_copy
-        layout_properties: {column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: Amount Paid, font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
-        name: label_8_copy
-        layout_properties: {column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: Balance, font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
-        name: label_9_copy
-        layout_properties: {column: CKUPEL}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_balBF_copy
-      layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_BalBFAmountDue_copy
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_BalBFAmountPaid_copy
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '   ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_BalBFBal_copy
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Balance B/F', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_BalBF_copy
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_rent_copy
-      layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_RentDue_copy
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Rent', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_Rent_copy
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_RentPaid_copy
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_RentBal_copy
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_water_copy
-      layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Water', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_Water_copy
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_WaterDue_copy
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_WaterPaid_copy
-        layout_properties: {grid_position: 'GSUUXT,WYGEZZ', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_WaterBal_copy
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_garbage_copy
-      layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Garbage', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_Garbage_copy
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_GarbageDue_copy
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_GarbagePaid_copy
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_GarbageBal_copy
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_rentDeposit_copy
-      layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Rent Deposit
-
-            ', font_size: null, font: '', spacing_above: small, icon_align: left,
-          spacing_below: small, italic: false, background: '', bold: false, underline: false,
-          icon: ''}
-        name: lbl_RentDeposit_copy
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_RentDepositBal_copy
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_RentDepositPaid_copy
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_RentDepositDue_copy
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_waterDeposit_copy
-      layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Water Deposit', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_WaterDeposit_copy
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_WaterDepositBal_copy
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_WaterDepositPaid_copy
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_WaterDepositDue_copy
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_tenancyAgreement_copy
-      layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Tenancy Agreement', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_TenancyAgreement_copy
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_TenancyAgreementBal_copy
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_TenancyAgreementPaid_copy
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_TenancyAgreementDue_copy
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_repair_copy
-      layout_properties:
-        col_widths: {}
-        grid_position: GGNPTB,MAQKGH
-      components:
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_RepairPaid_copy
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Repair', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_Repair_copy
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_RepairDue_copy
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_RepairBal_copy
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: solid, foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_penalty_copy
-      layout_properties:
-        col_widths: {}
-        grid_position: BOTRXV,PZOIAU
-      components:
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' Penalty', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_Penalty_copy
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_PenaltyDue_copy
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_PenaltyPaid_copy
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: '', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-          underline: false, icon: ''}
-        name: lbl_PenaltyBal_copy
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
-    - type: DataRowPanel
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        auto_display_data: true, visible: true, item: null, font_size: 10, font: '',
-        spacing_above: none, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false}
-      name: data_row_panel_total_copy
-      layout_properties: {}
-      components:
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
-        name: lbl_TotalPaid_copy
-        layout_properties: {grid_position: 'GSUUXT,TNLQYM', column: NOBOUX}
-      - type: Label
-        properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-          visible: true, text: 'Total (Kshs) ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
-        name: lbl_Total_copy
-        layout_properties: {column: QSRPEV, grid_position: 'GSUUXT,YPEOWQ'}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
-        name: lbl_TotalDue_copy
-        layout_properties: {grid_position: 'GSUUXT,MAQCRM', column: AOZKJM}
-      - type: Label
-        properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-          visible: true, text: ' ', font_size: null, font: '', spacing_above: small,
-          icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-          underline: false, icon: ''}
-        name: lbl_TotalBal_copy
-        layout_properties: {grid_position: 'GSUUXT,KGNWRO', column: CKUPEL}
+  name: card_1_copy
+  properties: {background: '', border: solid, col_spacing: medium, col_widths: '{"JVSDJC":10,"OJDVKC":20,"GXKTYF":10,"VCWJCW":20,"GQVSID":10,"RKSLXH":20,"TSDXGF":10,"LSTAWV":20}', foreground: '', role: null, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: never}
+  type: ColumnPanel
+container:
+  properties: {background: 'theme:White', border: '', col_spacing: medium, col_widths: '{"IJVPJR":55}', foreground: '', role: null, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: mobile}
+  type: ColumnPanel
 is_package: true

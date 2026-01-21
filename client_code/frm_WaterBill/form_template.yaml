@@ -1,195 +1,142 @@
-container:
-  type: ColumnPanel
-  properties: {col_widths: '{}'}
 components:
-- type: Label
-  properties: {role: headline, align: center, tooltip: '', border: '', foreground: 'theme:Black',
-    visible: true, text: Water Meter Reading, font_size: 20, font: '', spacing_above: small,
-    icon_align: left, spacing_below: small, italic: false, background: 'theme:Secondary
-      700', bold: false, underline: false, icon: ''}
-  name: label_2
-  layout_properties:
+- layout_properties:
     col_widths: {}
     grid_position: YTXLQJ,BZQITK
-- type: Spacer
-  properties: {height: 32}
+  name: label_2
+  properties: {align: center, background: 'theme:Secondary 700', bold: false, border: '', font: '', font_size: 20, foreground: 'theme:Black', icon: '', icon_align: left, italic: false, role: headline, spacing_above: small, spacing_below: small, text: Water Meter Reading, tooltip: '', underline: false, visible: true}
+  type: Label
+- layout_properties: {grid_position: 'UEDEHL,MCUCNN'}
   name: spacer_2
-  layout_properties: {grid_position: 'UEDEHL,MCUCNN'}
-- type: Link
-  properties: {role: null, url: '', align: center, tooltip: '', border: '', foreground: '',
-    visible: true, text: Export Water Bill Template, font_size: 16, wrap_on: mobile,
-    font: '', col_spacing: medium, spacing_above: small, icon_align: left, col_widths: '',
-    spacing_below: small, italic: false, background: 'theme:Black', bold: false, underline: false,
-    icon: ''}
-  name: link_1
-  layout_properties: {grid_position: 'FLVEDZ,GHOQQP'}
-  event_bindings: {click: link_1_click}
-- type: Spacer
   properties: {height: 32}
+  type: Spacer
+- event_bindings: {click: link_1_click}
+  layout_properties: {grid_position: 'FLVEDZ,GHOQQP'}
+  name: link_1
+  properties: {align: center, background: 'theme:Black', bold: false, border: '', col_spacing: medium, col_widths: '', font: '', font_size: 16, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Export Water Bill Template, tooltip: '', underline: false, url: '', visible: true, wrap_on: mobile}
+  type: Link
+- layout_properties: {grid_position: 'DDOKIR,BOUXTS'}
   name: spacer_1
-  layout_properties: {grid_position: 'DDOKIR,BOUXTS'}
-- type: ColumnPanel
-  properties: {role: null, tooltip: '', border: '', foreground: '', visible: true,
-    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
-    spacing_below: small, background: ''}
-  name: card_2
-  layout_properties: {grid_position: 'QIGTPG,VORIHX'}
-  components:
-  - type: Button
-    properties: {role: secondary-color, align: full, tooltip: '', border: '', enabled: true,
-      foreground: 'theme:Secondary 700', visible: true, text: Save, font_size: 16,
-      font: '', spacing_above: small, icon_align: left, spacing_below: small, italic: false,
-      background: 'theme:Black', bold: false, underline: false, icon: ''}
-    name: btn_Save
+  properties: {height: 32}
+  type: Spacer
+- components:
+  - event_bindings: {click: btn_Save_click}
     layout_properties: {grid_position: 'TBZUXM,UKZLXF'}
-    event_bindings: {click: btn_Save_click}
-  - type: Button
-    properties: {role: secondary-color, align: full, tooltip: '', border: '', enabled: true,
-      foreground: 'theme:Secondary 700', visible: true, text: Edit, font_size: 16,
-      font: '', spacing_above: small, icon_align: left, spacing_below: small, italic: false,
-      background: 'theme:Black', bold: false, underline: false, icon: ''}
-    name: btn_Edit
+    name: btn_Save
+    properties: {align: full, background: 'theme:Black', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: 'theme:Secondary 700', icon: '', icon_align: left, italic: false, role: secondary-color, spacing_above: small, spacing_below: small, text: Save, tooltip: '', underline: false, visible: true}
+    type: Button
+  - event_bindings: {click: btn_Edit_click}
     layout_properties:
       col_widths: {}
       grid_position: TBZUXM,UUFXQQ
-    event_bindings: {click: btn_Edit_click}
-- type: ColumnPanel
-  properties: {role: card, tooltip: '', border: solid, foreground: '', visible: true,
-    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
-    spacing_below: small, background: ''}
-  name: card_1_copy
-  layout_properties:
-    col_widths: {}
-    grid_position: PDGNPW,KHHQPU
-  components:
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:Primary
-        700', visible: true, text: Meter Reading, font_size: 20, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-      underline: false, icon: ''}
+    name: btn_Edit
+    properties: {align: full, background: 'theme:Black', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: 'theme:Secondary 700', icon: '', icon_align: left, italic: false, role: secondary-color, spacing_above: small, spacing_below: small, text: Edit, tooltip: '', underline: false, visible: true}
+    type: Button
+  layout_properties: {grid_position: 'QIGTPG,VORIHX'}
+  name: card_2
+  properties: {background: '', border: '', col_spacing: medium, col_widths: '{}', foreground: '', role: null, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: mobile}
+  type: ColumnPanel
+- components:
+  - layout_properties: {grid_position: 'YEECBB,FKZOQH'}
     name: label_1
-    layout_properties: {grid_position: 'YEECBB,FKZOQH'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Date *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_WaterDate
-    layout_properties:
+    properties: {align: center, background: '', bold: false, border: '', font: '', font_size: 20, foreground: 'theme:Primary 700', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Meter Reading, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
       col_widths: {}
       grid_position: SOCZSH,BDMAIR
-  - type: DatePicker
-    properties: {role: null, align: left, max_date: '', pick_time: false, tooltip: '',
-      placeholder: DD-MM-YYYY, border: '', enabled: true, foreground: '', visible: true,
-      font_size: null, font: '', spacing_above: small, spacing_below: small, italic: false,
-      date: '', min_date: '', background: '', bold: false, underline: false, format: '%d-%m-%y'}
-    name: date_billed
+    name: lbl_WaterDate
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Date *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - event_bindings: {change: date_billed_change}
     layout_properties: {grid_position: 'SOCZSH,XCQXWV'}
-    event_bindings: {change: date_billed_change}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Tenant *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_Tenant
-    layout_properties:
+    name: date_billed
+    properties: {align: left, background: '', bold: false, border: '', date: '', enabled: true, font: '', font_size: null, foreground: '', format: '%d-%m-%y', italic: false, max_date: '', min_date: '', pick_time: false, placeholder: DD-MM-YYYY, role: null, spacing_above: small, spacing_below: small, tooltip: '', underline: false, visible: true}
+    type: DatePicker
+  - layout_properties:
       col_widths: {}
       grid_position: RQVVQC,XTWRQE
-  - type: DropDown
+    name: lbl_Tenant
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Tenant *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - event_bindings: {change: drop_down_tenants_change}
+    layout_properties: {grid_position: 'RQVVQC,JRDLST'}
+    name: drop_down_tenants
     properties:
-      role: null
       align: full
-      tooltip: ''
-      placeholder: Select tenant
-      border: ''
-      enabled: false
-      foreground: ''
-      items: []
-      visible: true
-      font_size: null
-      font: ''
-      spacing_above: small
-      spacing_below: small
-      italic: false
       background: ''
       bold: false
-      underline: false
+      border: ''
+      enabled: false
+      font: ''
+      font_size: null
+      foreground: ''
       include_placeholder: true
-    name: drop_down_tenants
-    layout_properties: {grid_position: 'RQVVQC,JRDLST'}
-    event_bindings: {change: drop_down_tenants_change}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Previous Meter Reading, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_PreviousReading
-    layout_properties:
+      italic: false
+      items: []
+      placeholder: Select tenant
+      role: null
+      spacing_above: small
+      spacing_below: small
+      tooltip: ''
+      underline: false
+      visible: true
+    type: DropDown
+  - layout_properties:
       col_widths: {}
       grid_position: ZBBLKS,VKRPOL
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: false, foreground: 'theme:Black', visible: true, text: '',
-      font_size: 16, font: '', spacing_above: small, type: number, spacing_below: small,
-      italic: false, background: 'theme:Gray 200', bold: false, underline: false}
-    name: txt_PreviousReading
-    layout_properties:
+    name: lbl_PreviousReading
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Previous Meter Reading, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
       col_widths: {}
       grid_position: ZBBLKS,ONQCKH
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Current Meter Reading  *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_CurrentMeterReading
-    layout_properties:
+    name: txt_PreviousReading
+    properties: {align: center, background: 'theme:Gray 200', bold: false, border: solid, enabled: false, font: '', font_size: 16, foreground: 'theme:Black', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+    type: TextBox
+  - layout_properties:
       col_widths: {}
       grid_position: IBVIVA,NWVVZH
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
-    name: txt_Current
+    name: lbl_CurrentMeterReading
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Current Meter Reading  *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - event_bindings: {change: txt_Current_change}
     layout_properties:
       col_widths: {}
       grid_position: IBVIVA,BBANAJ
-    event_bindings: {change: txt_Current_change}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Units Consumed, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_UnitsConsumed
-    layout_properties:
+    name: txt_Current
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+    type: TextBox
+  - layout_properties:
       col_widths: {}
       grid_position: RHOCFD,OOQZEE
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: true, foreground: 'theme:Black', visible: true, text: '',
-      font_size: 16, font: '', spacing_above: small, type: number, spacing_below: small,
-      italic: false, background: 'theme:Gray 200', bold: false, underline: false}
-    name: txt_Units
+    name: lbl_UnitsConsumed
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Units Consumed, tooltip: '', underline: false, visible: true}
+    type: Label
+  - event_bindings: {}
     layout_properties:
       col_widths: {}
       grid_position: RHOCFD,KFNMCK
-    event_bindings: {}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Total Consumption (Kshs), font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_Total
-    layout_properties:
+    name: txt_Units
+    properties: {align: center, background: 'theme:Gray 200', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: 'theme:Black', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+    type: TextBox
+  - layout_properties:
       col_widths: {}
       grid_position: WCNKBO,PSNUNK
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: false, foreground: 'theme:Black', visible: true, text: '',
-      font_size: 16, font: '', spacing_above: small, type: number, spacing_below: small,
-      italic: false, background: 'theme:Gray 200', bold: false, underline: false}
-    name: txt_TotalConsumption
-    layout_properties:
+    name: lbl_Total
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Total Consumption (Kshs), tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
       col_widths: {}
       grid_position: WCNKBO,DDUIVV
+    name: txt_TotalConsumption
+    properties: {align: center, background: 'theme:Gray 200', bold: false, border: solid, enabled: false, font: '', font_size: 16, foreground: 'theme:Black', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+    type: TextBox
+  layout_properties:
+    col_widths: {}
+    grid_position: PDGNPW,KHHQPU
+  name: card_1_copy
+  properties: {background: '', border: solid, col_spacing: medium, col_widths: '{}', foreground: '', role: card, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: mobile}
+  type: ColumnPanel
+container:
+  properties: {col_widths: '{}'}
+  type: ColumnPanel
 is_package: true

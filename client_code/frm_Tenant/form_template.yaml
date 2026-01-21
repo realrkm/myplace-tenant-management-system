@@ -1,408 +1,286 @@
-container:
-  type: ColumnPanel
-  properties: {col_widths: '{}'}
 components:
-- type: Spacer
-  properties: {height: 32}
+- layout_properties: {grid_position: 'DDOKIR,BOUXTS'}
   name: spacer_1
-  layout_properties: {grid_position: 'DDOKIR,BOUXTS'}
-- type: Label
-  properties: {role: headline, align: center, tooltip: '', border: '', foreground: 'theme:Black',
-    visible: true, text: Tenant Details, font_size: 20, font: '', spacing_above: small,
-    icon_align: left, spacing_below: small, italic: false, background: 'theme:Secondary
-      700', bold: false, underline: false, icon: ''}
-  name: label_2
-  layout_properties: {grid_position: 'SVPMZU,YYEAQR'}
-- type: Spacer
   properties: {height: 32}
+  type: Spacer
+- layout_properties: {grid_position: 'SVPMZU,YYEAQR'}
+  name: label_2
+  properties: {align: center, background: 'theme:Secondary 700', bold: false, border: '', font: '', font_size: 20, foreground: 'theme:Black', icon: '', icon_align: left, italic: false, role: headline, spacing_above: small, spacing_below: small, text: Tenant Details, tooltip: '', underline: false, visible: true}
+  type: Label
+- layout_properties: {grid_position: 'WBWRQA,MFFUNE'}
   name: spacer_5
-  layout_properties: {grid_position: 'WBWRQA,MFFUNE'}
-- type: ColumnPanel
-  properties: {col_widths: '{}'}
-  name: column_panel_2
-  layout_properties: {grid_position: 'EVWXSI,PGLPJT'}
-  components:
-  - type: Button
-    properties: {role: null, align: full, tooltip: '', border: '', enabled: true,
-      foreground: 'theme:Secondary 700', visible: true, text: Save, font_size: 16,
-      font: '', spacing_above: small, icon_align: left, spacing_below: small, italic: false,
-      background: 'theme:Black', bold: false, underline: false, icon: ''}
-    name: btn_Save
+  properties: {height: 32}
+  type: Spacer
+- components:
+  - event_bindings: {click: btn_Save_click}
     layout_properties: {grid_position: 'HPBJAW,MAWOUB'}
-    event_bindings: {click: btn_Save_click}
-  - type: Button
-    properties: {role: null, align: full, tooltip: '', border: '', enabled: true,
-      foreground: 'theme:Secondary 700', visible: true, text: Edit, font_size: 16,
-      font: '', spacing_above: small, icon_align: left, spacing_below: small, italic: false,
-      background: 'theme:Black', bold: false, underline: false, icon: ''}
-    name: btn_Edit
+    name: btn_Save
+    properties: {align: full, background: 'theme:Black', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: 'theme:Secondary 700', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Save, tooltip: '', underline: false, visible: true}
+    type: Button
+  - event_bindings: {click: btn_Edit_click}
     layout_properties: {grid_position: 'HPBJAW,ADRTRQ'}
-    event_bindings: {click: btn_Edit_click}
-- type: ColumnPanel
-  properties: {role: card, tooltip: '', border: solid, foreground: '', visible: true,
-    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
-    spacing_below: small, background: ''}
-  name: card_1
-  layout_properties: {grid_position: 'PDGNPW,UJIXLN'}
-  components:
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:Primary
-        700', visible: true, text: Personal Details, font_size: 20, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-      underline: false, icon: ''}
+    name: btn_Edit
+    properties: {align: full, background: 'theme:Black', bold: false, border: '', enabled: true, font: '', font_size: 16, foreground: 'theme:Secondary 700', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Edit, tooltip: '', underline: false, visible: true}
+    type: Button
+  layout_properties: {grid_position: 'EVWXSI,PGLPJT'}
+  name: column_panel_2
+  properties: {col_widths: '{}'}
+  type: ColumnPanel
+- components:
+  - layout_properties: {grid_position: 'JJJEEZ,TGALQF'}
     name: label_1
-    layout_properties: {grid_position: 'JJJEEZ,TGALQF'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Name *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
+    properties: {align: center, background: '', bold: false, border: '', font: '', font_size: 20, foreground: 'theme:Primary 700', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Personal Details, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'MMPTRG,VYYSMX'}
     name: lbl_Name
-    layout_properties: {grid_position: 'MMPTRG,VYYSMX'}
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Name *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'MMPTRG,NVXNWD'}
     name: txt_Name
-    layout_properties: {grid_position: 'MMPTRG,NVXNWD'}
-  - type: ColumnPanel
-    properties: {col_widths: '{}'}
-    name: column_panel_1
-    layout_properties: {grid_position: 'OJJIUL,JSVWGZ'}
-    components:
-    - type: Label
-      properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-        visible: true, text: ID / PP No *, font_size: 16, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-        bold: false, underline: false, icon: ''}
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
+  - components:
+    - layout_properties: {grid_position: 'LAQTXD,AMEGAD'}
       name: lbl_ID
-      layout_properties: {grid_position: 'LAQTXD,AMEGAD'}
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
+      properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: ID / PP No *, tooltip: '', underline: false, visible: true}
+      type: Label
+    layout_properties: {grid_position: 'OJJIUL,JSVWGZ'}
+    name: column_panel_1
+    properties: {col_widths: '{}'}
+    type: ColumnPanel
+  - layout_properties: {grid_position: 'OJJIUL,CCTMOD'}
     name: txt_IDPPNo
-    layout_properties: {grid_position: 'OJJIUL,CCTMOD'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Mobile *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
+  - layout_properties: {grid_position: 'LDWKSO,YOHTXT'}
     name: lbl_Mobile
-    layout_properties: {grid_position: 'LDWKSO,YOHTXT'}
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: +2547xx-xxx-xxx,
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Mobile *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'LDWKSO,UGNXZQ'}
     name: txt_Mobile
-    layout_properties: {grid_position: 'LDWKSO,UGNXZQ'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Email, font_size: 16, font: '', spacing_above: small, icon_align: left,
-      spacing_below: small, italic: false, background: 'theme:Black', bold: false,
-      underline: false, icon: ''}
-    name: lbl_Email
-    layout_properties:
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: +2547xx-xxx-xxx, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
+  - layout_properties:
       col_widths: {}
       grid_position: HXOTJP,IMCIKS
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
-    name: txt_Email
+    name: lbl_Email
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Email, tooltip: '', underline: false, visible: true}
+    type: Label
+  - event_bindings: {}
     layout_properties:
       col_widths: {}
       grid_position: HXOTJP,WRXGUH
-    event_bindings: {}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Family Size *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_Family
-    layout_properties:
+    name: txt_Email
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
+  - layout_properties:
       col_widths: {}
       grid_position: ZVHCVD,QWZLTD
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: Enter number,
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
-    name: txt_FamilySize
-    layout_properties:
+    name: lbl_Family
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Family Size *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
       col_widths: {}
       grid_position: ZVHCVD,LNDGID
-- type: Spacer
-  properties: {height: 32}
+    name: txt_FamilySize
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: Enter number, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+    type: TextBox
+  layout_properties: {grid_position: 'PDGNPW,UJIXLN'}
+  name: card_1
+  properties: {background: '', border: solid, col_spacing: medium, col_widths: '{}', foreground: '', role: card, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: mobile}
+  type: ColumnPanel
+- layout_properties: {grid_position: 'SIJKNE,FFRNPE'}
   name: spacer_2
-  layout_properties: {grid_position: 'SIJKNE,FFRNPE'}
-- type: ColumnPanel
-  properties: {role: card, tooltip: '', border: solid, foreground: '', visible: true,
-    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
-    spacing_below: small, background: ''}
-  name: card_1_copy
+  properties: {height: 32}
+  type: Spacer
+- components:
+  - layout_properties: {grid_position: 'JJJEEZ,TGALQF'}
+    name: lbl_Section2
+    properties: {align: center, background: '', bold: false, border: '', font: '', font_size: 20, foreground: 'theme:Primary 700', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Next Of Kin Details, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
+      col_widths: {}
+      grid_position: RNHHFZ,QHPWYS
+    name: lbl_Kin
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Kin's Name *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
+      col_widths: {}
+      grid_position: RNHHFZ,SWDFBJ
+    name: txt_KinName
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
+  - layout_properties:
+      col_widths: {}
+      grid_position: RQVVQC,XTWRQE
+    name: lbl_Phone
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Phone *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
+      col_widths: {}
+      grid_position: RQVVQC,IHHIZK
+    name: txt_KinPhone
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: +2547xx-xxx-xxx, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
+  - layout_properties:
+      col_widths: {}
+      grid_position: ZBBLKS,VKRPOL
+    name: lbl_Relationship
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Relationship *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
+      col_widths: {}
+      grid_position: ZBBLKS,ONQCKH
+    name: txt_Relationship
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
   layout_properties:
     col_widths: {}
     grid_position: ZYSUHH,SXQGCJ
-  components:
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:Primary
-        700', visible: true, text: Next Of Kin Details, font_size: 20, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-      underline: false, icon: ''}
-    name: lbl_Section2
-    layout_properties: {grid_position: 'JJJEEZ,TGALQF'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Kin's Name *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_Kin
-    layout_properties:
-      col_widths: {}
-      grid_position: RNHHFZ,QHPWYS
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
-    name: txt_KinName
-    layout_properties:
-      col_widths: {}
-      grid_position: RNHHFZ,SWDFBJ
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Phone *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_Phone
-    layout_properties:
-      col_widths: {}
-      grid_position: RQVVQC,XTWRQE
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: +2547xx-xxx-xxx,
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
-    name: txt_KinPhone
-    layout_properties:
-      col_widths: {}
-      grid_position: RQVVQC,IHHIZK
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Relationship *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_Relationship
-    layout_properties:
-      col_widths: {}
-      grid_position: ZBBLKS,VKRPOL
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
-    name: txt_Relationship
-    layout_properties:
-      col_widths: {}
-      grid_position: ZBBLKS,ONQCKH
-- type: Spacer
-  properties: {height: 32}
+  name: card_1_copy
+  properties: {background: '', border: solid, col_spacing: medium, col_widths: '{}', foreground: '', role: card, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: mobile}
+  type: ColumnPanel
+- layout_properties: {grid_position: 'EJASMB,CJCCLY'}
   name: spacer_3
-  layout_properties: {grid_position: 'EJASMB,CJCCLY'}
-- type: ColumnPanel
-  properties: {role: card, tooltip: '', border: solid, foreground: '', visible: true,
-    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
-    spacing_below: small, background: ''}
-  name: card_1_copy_3
+  properties: {height: 32}
+  type: Spacer
+- components:
+  - layout_properties: {grid_position: 'JJJEEZ,TGALQF'}
+    name: lbl_WorkDetails
+    properties: {align: center, background: '', bold: false, border: '', font: '', font_size: 20, foreground: 'theme:Primary 700', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Work Details, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'MMPTRG,VYYSMX'}
+    name: lbl_PlaceOfWork
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Place Of Work *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'MMPTRG,HUOPSV'}
+    name: txt_Work
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
+  - components:
+    - layout_properties: {grid_position: 'LAQTXD,AMEGAD'}
+      name: lbl_Position
+      properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Position *, tooltip: '', underline: false, visible: true}
+      type: Label
+    layout_properties: {grid_position: 'OJJIUL,JSVWGZ'}
+    name: column_panel_1_copy
+    properties: {col_widths: '{}'}
+    type: ColumnPanel
+  - layout_properties: {grid_position: 'OJJIUL,CCTMOD'}
+    name: txt_Position
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
+  - layout_properties: {grid_position: 'LDWKSO,YOHTXT'}
+    name: lbl_Box
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: P.O. Box Address *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'LDWKSO,UGNXZQ'}
+    name: txt_Address
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: 'Enter address number ', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
+  - layout_properties:
+      col_widths: {}
+      grid_position: HXOTJP,IMCIKS
+    name: lbl_Code
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Code *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
+      col_widths: {}
+      grid_position: HXOTJP,KLKYTX
+    name: txt_Code
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: Enter code number, role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
+  - layout_properties:
+      col_widths: {}
+      grid_position: ZVHCVD,ONUSMG
+    name: lbl_Town
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Town *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
+      col_widths: {}
+      grid_position: ZVHCVD,LNDGID
+    name: txt_Town
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
+  - layout_properties:
+      col_widths: {}
+      grid_position: ZGTLHT,ZOHQZW
+    name: lbl_Tel
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Tel (Work) *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
+      col_widths: {}
+      grid_position: ZGTLHT,ORTPEM
+    name: txt_WorkTel
+    properties: {align: center, background: '', bold: false, border: solid, enabled: true, font: '', font_size: 16, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: text, underline: false, visible: true}
+    type: TextBox
   layout_properties:
     col_widths: {}
     grid_position: AHXWUO,FYJNDC
-  components:
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:Primary
-        700', visible: true, text: Work Details, font_size: 20, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-      underline: false, icon: ''}
-    name: lbl_WorkDetails
-    layout_properties: {grid_position: 'JJJEEZ,TGALQF'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Place Of Work *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_PlaceOfWork
-    layout_properties: {grid_position: 'MMPTRG,VYYSMX'}
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
-    name: txt_Work
-    layout_properties: {grid_position: 'MMPTRG,HUOPSV'}
-  - type: ColumnPanel
-    properties: {col_widths: '{}'}
-    name: column_panel_1_copy
-    layout_properties: {grid_position: 'OJJIUL,JSVWGZ'}
-    components:
-    - type: Label
-      properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-        visible: true, text: Position *, font_size: 16, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-        bold: false, underline: false, icon: ''}
-      name: lbl_Position
-      layout_properties: {grid_position: 'LAQTXD,AMEGAD'}
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
-    name: txt_Position
-    layout_properties: {grid_position: 'OJJIUL,CCTMOD'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: P.O. Box Address *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_Box
-    layout_properties: {grid_position: 'LDWKSO,YOHTXT'}
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: 'Enter
-        address number ', border: solid, enabled: true, foreground: '', visible: true,
-      text: '', font_size: 16, font: '', spacing_above: small, type: text, spacing_below: small,
-      italic: false, background: '', bold: false, underline: false}
-    name: txt_Address
-    layout_properties: {grid_position: 'LDWKSO,UGNXZQ'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Code *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_Code
-    layout_properties:
-      col_widths: {}
-      grid_position: HXOTJP,IMCIKS
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: Enter code number,
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
-    name: txt_Code
-    layout_properties:
-      col_widths: {}
-      grid_position: HXOTJP,KLKYTX
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Town *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_Town
-    layout_properties:
-      col_widths: {}
-      grid_position: ZVHCVD,ONUSMG
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
-    name: txt_Town
-    layout_properties:
-      col_widths: {}
-      grid_position: ZVHCVD,LNDGID
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Tel (Work) *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_Tel
-    layout_properties:
-      col_widths: {}
-      grid_position: ZGTLHT,ZOHQZW
-  - type: TextBox
-    properties: {role: null, align: center, hide_text: false, tooltip: '', placeholder: '',
-      border: solid, enabled: true, foreground: '', visible: true, text: '', font_size: 16,
-      font: '', spacing_above: small, type: text, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false}
-    name: txt_WorkTel
-    layout_properties:
-      col_widths: {}
-      grid_position: ZGTLHT,ORTPEM
-- type: Spacer
-  properties: {height: 32}
+  name: card_1_copy_3
+  properties: {background: '', border: solid, col_spacing: medium, col_widths: '{}', foreground: '', role: card, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: mobile}
+  type: ColumnPanel
+- layout_properties: {grid_position: 'SPXOQN,MEGWUV'}
   name: spacer_4
-  layout_properties: {grid_position: 'SPXOQN,MEGWUV'}
-- type: ColumnPanel
-  properties: {role: card, tooltip: '', border: solid, foreground: '', visible: true,
-    wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
-    spacing_below: small, background: ''}
-  name: card_1_copy_2
+  properties: {height: 32}
+  type: Spacer
+- components:
+  - layout_properties: {grid_position: 'JJJEEZ,TGALQF'}
+    name: lbl_Assigned
+    properties: {align: center, background: '', bold: false, border: '', font: '', font_size: 20, foreground: 'theme:Primary 700', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Unit Assigned, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties:
+      col_widths: {}
+      grid_position: RNHHFZ,QHPWYS
+    name: lbl_Date
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Date Assigned  *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - event_bindings: {change: date_assigned_change}
+    layout_properties: {grid_position: 'RNHHFZ,NBVRFS'}
+    name: date_assigned
+    properties: {align: left, background: '', bold: false, border: '', date: '', enabled: true, font: '', font_size: null, foreground: '', format: '%d-%m-%Y', italic: false, max_date: '', min_date: '', pick_time: false, placeholder: DD-MM-YYYY, role: null, spacing_above: small, spacing_below: small, tooltip: '', underline: false, visible: true}
+    type: DatePicker
+  - layout_properties:
+      col_widths: {}
+      grid_position: RQVVQC,XTWRQE
+    name: lbl_HouseNo
+    properties: {align: center, background: 'theme:Black', bold: false, border: '', font: '', font_size: 16, foreground: 'theme:White', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: House No *, tooltip: '', underline: false, visible: true}
+    type: Label
+  - layout_properties: {grid_position: 'RQVVQC,ANTHZQ'}
+    name: drop_down_HouseNo
+    properties:
+      align: full
+      background: ''
+      bold: false
+      border: ''
+      enabled: true
+      font: ''
+      font_size: null
+      foreground: ''
+      include_placeholder: true
+      italic: false
+      items: []
+      placeholder: Select house number
+      role: null
+      spacing_above: small
+      spacing_below: small
+      tooltip: ''
+      underline: false
+      visible: true
+    type: DropDown
   layout_properties:
     col_widths: {}
     grid_position: XITFGK,YZKKKG
-  components:
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:Primary
-        700', visible: true, text: Unit Assigned, font_size: 20, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-      underline: false, icon: ''}
-    name: lbl_Assigned
-    layout_properties: {grid_position: 'JJJEEZ,TGALQF'}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: Date Assigned  *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_Date
-    layout_properties:
-      col_widths: {}
-      grid_position: RNHHFZ,QHPWYS
-  - type: DatePicker
-    properties: {role: null, align: left, max_date: '', pick_time: false, tooltip: '',
-      placeholder: DD-MM-YYYY, border: '', enabled: true, foreground: '', visible: true,
-      font_size: null, font: '', spacing_above: small, spacing_below: small, italic: false,
-      date: '', min_date: '', background: '', bold: false, underline: false, format: '%d-%m-%Y'}
-    name: date_assigned
-    layout_properties: {grid_position: 'RNHHFZ,NBVRFS'}
-    event_bindings: {change: date_assigned_change}
-  - type: Label
-    properties: {role: null, align: center, tooltip: '', border: '', foreground: 'theme:White',
-      visible: true, text: House No *, font_size: 16, font: '', spacing_above: small,
-      icon_align: left, spacing_below: small, italic: false, background: 'theme:Black',
-      bold: false, underline: false, icon: ''}
-    name: lbl_HouseNo
-    layout_properties:
-      col_widths: {}
-      grid_position: RQVVQC,XTWRQE
-  - type: DropDown
-    properties:
-      role: null
-      align: full
-      tooltip: ''
-      placeholder: Select house number
-      border: ''
-      enabled: true
-      foreground: ''
-      items: []
-      visible: true
-      font_size: null
-      font: ''
-      spacing_above: small
-      spacing_below: small
-      italic: false
-      background: ''
-      bold: false
-      underline: false
-      include_placeholder: true
-    name: drop_down_HouseNo
-    layout_properties: {grid_position: 'RQVVQC,ANTHZQ'}
-- type: Spacer
-  properties: {height: 32}
-  name: spacer_2_copy_2
-  layout_properties:
+  name: card_1_copy_2
+  properties: {background: '', border: solid, col_spacing: medium, col_widths: '{}', foreground: '', role: card, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: mobile}
+  type: ColumnPanel
+- layout_properties:
     col_widths: {}
     grid_position: OLTWDZ,FGVHFW
+  name: spacer_2_copy_2
+  properties: {height: 32}
+  type: Spacer
+container:
+  properties: {col_widths: '{}'}
+  type: ColumnPanel
 is_package: true
